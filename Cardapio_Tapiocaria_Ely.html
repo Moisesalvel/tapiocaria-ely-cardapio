@@ -1,0 +1,2740 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tapiocaria Ely — Cardápio Completo &amp; Comandas · Manaus/AM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-creme: #fbf7f0;
+      --bg-areia: #f2eadc;
+      --mata-escura: #0c3325;
+      --mata-media: #16543d;
+      --folha-ouro: #c8861d;
+      --terracota: #8f461c;
+      --boto-rosa: #e56396;
+      --boto-suave: #ffd8e8;
+      --texto: #172620;
+      --texto-suave: #566860;
+      --borda: #e5dac8;
+      --branco: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      background:
+        radial-gradient(circle at 92% 8%, rgba(229, 99, 150, 0.08), transparent 28%),
+        radial-gradient(circle at 6% 42%, rgba(22, 84, 61, 0.07), transparent 34%),
+        var(--bg-creme);
+      color: var(--texto);
+      overflow-x: hidden;
+    }
+
+    .top-utility {
+      background: var(--mata-escura);
+      color: #e9f5ef;
+      font-size: 12px;
+      padding: 8px 20px;
+    }
+
+    .top-utility-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .utility-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+    }
+
+    .main-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(251, 247, 240, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--borda);
+    }
+
+    .header-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 13px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .logo-brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      color: var(--mata-escura);
+    }
+
+    .logo-emblem {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--mata-escura), var(--mata-media));
+      display: grid;
+      place-items: center;
+      color: #fff;
+      box-shadow: 0 6px 16px rgba(12, 51, 37, 0.18);
+    }
+
+    .logo-name {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 25px;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .logo-tag {
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: var(--terracota);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      align-items: center;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--texto);
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--terracota); }
+
+    @media (max-width: 860px) {
+      .nav-links { display: none; }
+    }
+
+    .btn-order-top {
+      background: var(--terracota);
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      padding: 10px 18px;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 6px 16px rgba(143, 70, 28, 0.22);
+    }
+
+    .bag-pill {
+      background: var(--boto-suave);
+      color: #7c1d46;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    /* Hero Editorial Amazônico */
+    .hero-section {
+      max-width: 1240px;
+      margin: 24px auto 0;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: 1.05fr 1.15fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    @media (max-width: 920px) {
+      .hero-section { grid-template-columns: 1fr; }
+    }
+
+    .hero-kicker {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--terracota);
+    }
+
+    .hero-headline {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(42px, 5vw, 64px);
+      line-height: 0.98;
+      margin: 10px 0 14px;
+      font-weight: 700;
+      color: var(--mata-escura);
+    }
+
+    .hero-headline em {
+      font-style: italic;
+      color: var(--boto-rosa);
+    }
+
+    .hero-copy {
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--texto-suave);
+      margin: 0 0 20px;
+      max-width: 495px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .btn-primary-warm {
+      background: var(--terracota);
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      padding: 12px 22px;
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .btn-outline-warm {
+      background: #fff;
+      color: var(--mata-escura);
+      border: 1px solid #cbbba4;
+      border-radius: 999px;
+      padding: 12px 20px;
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .pillars-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      padding-top: 16px;
+      border-top: 1px solid var(--borda);
+    }
+
+    @media (max-width: 560px) {
+      .pillars-4 { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    .pillar-item {
+      text-align: center;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--mata-escura);
+    }
+
+    .pillar-icon {
+      width: 36px;
+      height: 36px;
+      margin: 0 auto 6px;
+      border-radius: 10px;
+      background: #f4ebe0;
+      border: 1px solid #e2d3be;
+      display: grid;
+      place-items: center;
+      color: var(--terracota);
+    }
+
+    .hero-visual-card {
+      position: relative;
+      border-radius: 28px;
+      overflow: hidden;
+      min-height: 400px;
+      background:
+        radial-gradient(circle at 75% 25%, rgba(229, 99, 150, 0.24), transparent 45%),
+        radial-gradient(circle at 20% 85%, rgba(200, 134, 29, 0.22), transparent 45%),
+        linear-gradient(155deg, #0b2e21 0%, #154e39 58%, #0e3839 100%);
+      box-shadow: 0 22px 46px rgba(12, 51, 37, 0.18);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 22px;
+      color: #fff;
+      perspective: 900px;
+    }
+
+    .scene-stage-3d {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transform-style: preserve-3d;
+      transition: transform 0.16s ease-out;
+      position: relative;
+    }
+
+    .boto-float-anim {
+      animation: floatBoto 4.5s ease-in-out infinite;
+      filter: drop-shadow(0 18px 22px rgba(229, 99, 150, 0.35));
+    }
+
+    @keyframes floatBoto {
+      0%, 100% { transform: translateY(0px) rotate(-2deg); }
+      50% { transform: translateY(-10px) rotate(3deg); }
+    }
+
+    .leaf-float-left {
+      position: absolute;
+      left: 10px;
+      bottom: 18px;
+      animation: floatLeaf 5.2s ease-in-out infinite;
+      opacity: 0.92;
+    }
+
+    .leaf-float-right {
+      position: absolute;
+      right: 12px;
+      top: 16px;
+      animation: floatLeaf 4.8s ease-in-out infinite reverse;
+      opacity: 0.92;
+    }
+
+    @keyframes floatLeaf {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-8px) rotate(5deg); }
+    }
+
+    .hero-caption-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      background: rgba(6, 25, 18, 0.68);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 12px 16px;
+      border-radius: 16px;
+      font-size: 13px;
+    }
+
+    /* Seções Gerais */
+    .section-wrap {
+      max-width: 1240px;
+      margin: 48px auto 0;
+      padding: 0 20px;
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .section-title {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 36px;
+      font-weight: 700;
+      margin: 0;
+      color: var(--mata-escura);
+    }
+
+    .search-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+    }
+
+    .tabs-row {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+    }
+
+    .cat-tab {
+      border: 1px solid #d7cbb8;
+      background: #fff;
+      color: var(--mata-escura);
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .cat-tab.active {
+      background: var(--mata-escura);
+      color: #fff;
+      border-color: var(--mata-escura);
+    }
+
+    .search-inp {
+      padding: 9px 14px;
+      border-radius: 999px;
+      border: 1px solid #d4c6b0;
+      background: #fff;
+      min-width: 240px;
+      font-family: inherit;
+      font-size: 13px;
+    }
+
+    .subcat-title {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--mata-escura);
+      margin: 28px 0 12px;
+      border-left: 4px solid var(--boto-rosa);
+      padding-left: 10px;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 16px;
+    }
+
+    .menu-card {
+      background: #fff;
+      border: 1px solid var(--borda);
+      border-radius: 20px;
+      padding: 14px;
+      box-shadow: 0 6px 18px rgba(23, 38, 32, 0.05);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .menu-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 24px rgba(23, 38, 32, 0.09);
+    }
+
+    .card-thumb {
+      position: relative;
+      height: 152px;
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 10px 12px;
+      margin-bottom: 10px;
+      border: 1px solid rgba(12, 51, 37, 0.08);
+    }
+
+    .card-svg-art {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px 10px 8px;
+      transition: transform 0.35s ease;
+      z-index: 0;
+    }
+
+    .card-svg-art svg {
+      width: 100%;
+      height: 100%;
+      max-height: 118px;
+      filter: drop-shadow(0 6px 10px rgba(12, 51, 37, 0.14));
+    }
+
+    .menu-card:hover .card-svg-art {
+      transform: scale(1.06) translateY(-2px);
+    }
+
+    .thumb-badge {
+      position: relative;
+      z-index: 2;
+      align-self: flex-start;
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--mata-escura);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.10);
+    }
+
+    .thumb-art {
+      position: relative;
+      z-index: 2;
+      align-self: flex-end;
+      font-size: 10.5px;
+      font-weight: 800;
+      color: var(--mata-escura);
+      background: rgba(255, 255, 255, 0.92);
+      padding: 3px 8px;
+      border-radius: 999px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+    .card-title {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 22px;
+      font-weight: 700;
+      margin: 0 0 4px;
+      color: var(--mata-escura);
+    }
+
+    .card-desc {
+      font-size: 12.5px;
+      color: var(--texto-suave);
+      line-height: 1.45;
+      margin: 0 0 12px;
+    }
+
+    .card-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 8px;
+      border-top: 1px dashed #eadfce;
+      gap: 8px;
+    }
+
+    .card-price {
+      font-weight: 800;
+      font-size: 14.5px;
+      color: var(--terracota);
+    }
+
+    .btn-circle-add {
+      border: none;
+      border-radius: 999px;
+      padding: 7px 13px;
+      background: var(--mata-escura);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .btn-circle-add:hover { background: var(--terracota); }
+
+    /* Modal para escolher tamanho/sabor/recheios antes de adicionar */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(12, 33, 25, 0.65);
+      backdrop-filter: blur(5px);
+      z-index: 60;
+      display: none;
+      place-items: center;
+      padding: 16px;
+    }
+
+    .modal-box {
+      width: 100%;
+      max-width: 460px;
+      background: #fff;
+      border-radius: 24px;
+      padding: 22px;
+      border: 1px solid var(--borda);
+      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.25);
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+
+    .modal-hero-art {
+      width: 100%;
+      height: 150px;
+      border-radius: 16px;
+      margin-top: 12px;
+      border: 1px solid var(--borda);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+    }
+
+    .modal-hero-art svg {
+      width: 100%;
+      height: 100%;
+      max-height: 122px;
+      filter: drop-shadow(0 8px 14px rgba(12, 51, 37, 0.14));
+    }
+
+    .opt-group-title {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--terracota);
+      margin: 14px 0 8px;
+    }
+
+    .opt-pill-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .opt-choice {
+      border: 1px solid #d7cbb8;
+      background: #fcfaf6;
+      border-radius: 12px;
+      padding: 9px 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .opt-choice.selected {
+      border-color: var(--mata-escura);
+      background: #eaf5ef;
+      color: var(--mata-escura);
+    }
+
+    .modal-msg-erro {
+      display: none;
+      margin-top: 10px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      background: #fff0f6;
+      border: 1px solid #f7a8c9;
+      color: #871c48;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
+    /* Cartão Fidelidade Amazônico */
+    .loyalty-band {
+      background:
+        radial-gradient(circle at 88% 18%, rgba(229, 99, 150, 0.25), transparent 42%),
+        linear-gradient(145deg, #0b2e21 0%, #154e39 60%, #0e3839 100%);
+      color: #fff;
+      border-radius: 26px;
+      padding: 28px;
+      box-shadow: 0 14px 34px rgba(12, 51, 37, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .loyalty-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 1.15fr;
+      gap: 26px;
+      align-items: center;
+    }
+
+    @media (max-width: 860px) {
+      .loyalty-grid { grid-template-columns: 1fr; }
+    }
+
+    .loyalty-card-box {
+      background: rgba(6, 25, 18, 0.62);
+      border: 1px solid rgba(255, 216, 232, 0.35);
+      border-radius: 22px;
+      padding: 20px;
+      backdrop-filter: blur(8px);
+    }
+
+    .stamps-10 {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+      margin: 16px 0;
+    }
+
+    .stamp-slot {
+      aspect-ratio: 1 / 1;
+      border-radius: 16px;
+      border: 1.5px dashed rgba(255, 255, 255, 0.28);
+      background: rgba(255, 255, 255, 0.05);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 800;
+      color: rgba(255, 255, 255, 0.65);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .stamp-slot.filled {
+      border-style: solid;
+      border-color: #ff9bc6;
+      background: linear-gradient(135deg, rgba(229, 99, 150, 0.34), rgba(22, 84, 61, 0.65));
+      color: #fff;
+      box-shadow: 0 6px 14px rgba(229, 99, 150, 0.25);
+    }
+
+    .stamp-slot.reward-slot {
+      border-color: #ffd37a;
+      background: rgba(200, 134, 29, 0.22);
+      color: #ffe2a8;
+    }
+
+    .stamp-slot.reward-slot.filled {
+      background: linear-gradient(135deg, #e56396, #c8861d);
+      color: #fff;
+      border-color: #fff;
+    }
+
+    .btn-redeem-loyalty {
+      width: 100%;
+      padding: 11px 16px;
+      border-radius: 999px;
+      border: none;
+      background: #e56396;
+      color: #fff;
+      font-weight: 800;
+      font-size: 13.5px;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(229, 99, 150, 0.35);
+    }
+
+    .btn-redeem-loyalty:disabled {
+      background: rgba(255, 255, 255, 0.14);
+      color: rgba(255, 255, 255, 0.55);
+      cursor: not-allowed;
+      box-shadow: none;
+    }
+
+    /* Missão Desconto VIP (Instagram + Google Maps) */
+    .vip-discount-card {
+      background: linear-gradient(135deg, #fff6f9 0%, #fdf8ef 100%);
+      border: 1.5px solid #f2bdd3;
+      border-radius: 26px;
+      padding: 26px;
+      box-shadow: 0 10px 26px rgba(229, 99, 150, 0.08);
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    @media (max-width: 860px) {
+      .vip-discount-card { grid-template-columns: 1fr; }
+    }
+
+    .vip-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .vip-step-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: #fff;
+      border: 1px solid var(--borda);
+      border-radius: 16px;
+      padding: 11px 14px;
+    }
+
+    .btn-social-action {
+      border: none;
+      border-radius: 999px;
+      padding: 8px 15px;
+      font-size: 12.5px;
+      font-weight: 800;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-insta {
+      background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+      color: #fff;
+    }
+
+    .btn-gmaps {
+      background: #0c3325;
+      color: #fff;
+    }
+
+    .vip-activate-box {
+      background: #fff;
+      border: 1px solid var(--borda);
+      border-radius: 20px;
+      padding: 20px;
+    }
+
+    /* Checkout & Comandas de Pedido */
+    .checkout-section {
+      max-width: 1240px;
+      margin: 48px auto 0;
+      padding: 0 20px;
+    }
+
+    .checkout-card {
+      background: #fff;
+      border: 1px solid var(--borda);
+      border-radius: 26px;
+      padding: 28px;
+      box-shadow: 0 10px 28px rgba(23, 38, 32, 0.06);
+    }
+
+    .checkout-layout {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 28px;
+      margin-top: 18px;
+    }
+
+    @media (max-width: 860px) {
+      .checkout-layout { grid-template-columns: 1fr; }
+    }
+
+    .bag-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 0;
+      border-bottom: 1px solid #efe6d8;
+      font-size: 13.5px;
+    }
+
+    .bag-item-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .bag-thumb {
+      width: 50px;
+      height: 50px;
+      border-radius: 12px;
+      flex-shrink: 0;
+      border: 1px solid var(--borda);
+      background: #f4ebe0;
+      display: grid;
+      place-items: center;
+      padding: 4px;
+    }
+
+    .bag-thumb svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .obs-chips-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 6px;
+    }
+
+    .obs-chip {
+      border: 1px solid #d6c8b3;
+      background: #faf5ec;
+      color: var(--mata-escura);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .obs-chip:hover {
+      background: #eaf5ef;
+      border-color: var(--mata-escura);
+    }
+
+    .qty-ctrl { display: flex; align-items: center; gap: 6px; }
+    .qty-btn {
+      width: 26px; height: 26px; border-radius: 8px;
+      border: 1px solid #d5c7b2; background: #faf5ec;
+      font-weight: 800; cursor: pointer;
+    }
+
+    label.form-lbl {
+      display: block;
+      margin-top: 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--mata-escura);
+    }
+
+    input.form-inp, select.form-inp, textarea.form-inp {
+      width: 100%;
+      margin-top: 4px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid #d6c8b3;
+      background: #fcfaf6;
+      font-family: inherit;
+      font-size: 13.5px;
+    }
+
+    .total-box {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--borda);
+      font-size: 14px;
+    }
+
+    .total-line { display: flex; justify-content: space-between; margin: 5px 0; }
+    .total-final { font-size: 18px; font-weight: 800; color: var(--mata-escura); margin-top: 8px; }
+
+    .btn-finish-order {
+      margin-top: 14px;
+      width: 100%;
+      padding: 13px;
+      border: none;
+      border-radius: 999px;
+      background: var(--terracota);
+      color: #fff;
+      font-weight: 800;
+      font-size: 14.5px;
+      cursor: pointer;
+    }
+
+    .inline-alert {
+      display: none;
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .inline-alert.err {
+      background: #fff0f6;
+      border: 1px solid #f7a8c9;
+      color: #871c48;
+    }
+
+    .inline-alert.ok {
+      background: #eaf8f0;
+      border: 1px solid #9bd8b6;
+      color: #0c3325;
+    }
+
+    /* Painéis de Comanda Sempre Visíveis */
+    .comandas-wrapper {
+      margin-top: 24px;
+      padding-top: 22px;
+      border-top: 2px dashed var(--borda);
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 20px;
+    }
+
+    @media (max-width: 900px) {
+      .comandas-wrapper { grid-template-columns: 1fr; }
+    }
+
+    .comanda-panel {
+      background: #fcfaf6;
+      border: 1.5px solid #d9cbb6;
+      border-radius: 20px;
+      padding: 18px;
+    }
+
+    .comanda-panel.oficial {
+      background: #f3fbf7;
+      border-color: #8ccca9;
+    }
+
+    .comanda-panel-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .badge-status-comanda {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .badge-live {
+      background: #fde8c8;
+      color: #7c420c;
+    }
+
+    .badge-pendente {
+      background: #ffe0ec;
+      color: #871c48;
+    }
+
+    .badge-concluida {
+      background: #0c3325;
+      color: #e6f7ee;
+    }
+
+    pre.comanda-out {
+      margin: 8px 0 0;
+      padding: 14px;
+      border-radius: 14px;
+      background: #0c3325;
+      color: #e6f7ee;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      line-height: 1.5;
+      white-space: pre-wrap;
+      word-break: break-word;
+      border: 1px solid #1c5c44;
+    }
+
+    .comanda-actions-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .btn-wa-send {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 14px;
+      border-radius: 999px;
+      border: none;
+      background: #16543d;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    .btn-wa-send.alt {
+      background: #8f461c;
+    }
+
+    .btn-copy-comanda {
+      padding: 9px 14px;
+      border-radius: 999px;
+      border: 1px solid #0c3325;
+      background: #fff;
+      color: #0c3325;
+      font-weight: 800;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    .btn-pagseguro-link {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 9px 14px;
+      border-radius: 999px;
+      background: var(--mata-escura);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 12.5px;
+    }
+
+    .btn-confirm-pago {
+      margin-top: 8px;
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1.5px solid var(--boto-rosa);
+      background: #fff0f6;
+      color: #871c48;
+      font-weight: 800;
+      cursor: pointer;
+      font-size: 12.5px;
+    }
+
+    .historico-item {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: #fff;
+      border: 1px solid #cfe6d8;
+      font-size: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .footer-band {
+      margin-top: 60px;
+      background: #3d1f10;
+      color: #f6ede0;
+      padding: 32px 20px;
+    }
+
+    .footer-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .footer-title {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 30px;
+      font-weight: 700;
+      margin: 0 0 4px;
+    }
+  
+
+/* Atualizacao visual Luxo Amazonico: apenas CSS; cardapio e scripts originais preservados. */
+:root { --bg-creme:#faf6ec; --bg-areia:#eee4d0; --mata-escura:#082f26; --mata-media:#126349; --folha-ouro:#bd923f; --texto:#15372d; --texto-suave:#52695e; --borda:#dcd0b8; }
+body { background: radial-gradient(circle at 90% 4%,rgba(189,146,63,.13),transparent 32%),radial-gradient(circle at 2% 44%,rgba(18,99,73,.09),transparent 33%),#faf6ec; }
+.main-header { background:linear-gradient(110deg,#082f26,#12503d) !important; box-shadow:0 8px 28px rgba(5,40,30,.19); }
+.hero-section { background:linear-gradient(125deg,#082f26,#135a43) !important; border-bottom:4px solid #bd923f; }
+.hero-section h1, .hero-section h2 { text-shadow:0 3px 18px rgba(0,0,0,.12); }
+.section-wrap { scroll-margin-top:85px; }
+button, a { transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {outline:3px solid #d7ad5c;outline-offset:3px;}
+.btn-primary-warm,.btn-finish-order,.btn-order-top { box-shadow:0 5px 16px rgba(8,47,38,.18); }
+.btn-primary-warm:hover,.btn-finish-order:hover,.btn-order-top:hover { transform:translateY(-2px); }
+.cat-tab.active { box-shadow:0 3px 10px rgba(8,47,38,.16); }
+.footer-band { border-top:3px solid #bd923f; }
+@media(max-width:600px){ .section-wrap {scroll-margin-top:65px;} button { min-height:42px; } }
+@media(prefers-reduced-motion:reduce){button,a{transition:none!important;}html{scroll-behavior:auto;}}
+
+/* Cardapio completo em apresentacao moderna inspirada em apps de delivery */
+.cards-grid{gap:18px!important}.menu-card{border-radius:19px!important;box-shadow:0 8px 25px rgba(8,47,38,.10)!important;border:1px solid #e5dac8!important;overflow:hidden}.menu-card .card-thumb{height:190px!important;margin:-1px -1px 14px!important;border-radius:17px 17px 10px 10px!important}.menu-card .card-title{font-size:1.13rem!important}.menu-card .btn-circle-add{border-radius:24px!important;box-shadow:0 3px 10px #103f2a22}.ely-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}.card-thumb .thumb-badge,.card-thumb .thumb-art{position:relative;z-index:2}.card-thumb .thumb-art{background:#103c30dd;color:#fff;padding:3px 7px;border-radius:9px}.ely-photo-note{font-size:12px;color:#566860;margin:12px 0}
+
+/* Layout corrigido: cartoes separados e sem sobreposicao. */
+#cardapio{background:#fffdf8;border-radius:20px;padding:clamp(12px,3vw,25px)}
+#cardapio .cards-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:22px!important;align-items:stretch}
+#cardapio .menu-card{display:flex!important;flex-direction:column!important;justify-content:space-between!important;min-width:0;min-height:330px;gap:12px;padding:14px!important;border:1px solid #e4d8c3!important;border-radius:19px!important;background:#fff;box-shadow:0 7px 22px rgba(8,47,38,.09)!important;overflow:hidden}
+#cardapio .menu-card>div:first-child{display:block!important;min-width:0}
+#cardapio .card-thumb{display:flex!important;position:relative;width:100%!important;height:180px!important;margin:0 0 14px!important;overflow:hidden;border-radius:13px!important}
+#cardapio .card-svg-art{position:absolute;inset:0;z-index:0}
+#cardapio .ely-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+#cardapio .thumb-badge,#cardapio .thumb-art{position:relative;z-index:2}
+#cardapio .thumb-art{background:#0b3b2ecf;color:white;border-radius:8px;padding:3px 6px}
+#cardapio .card-title{font:700 22px Georgia,serif!important;margin:0 0 7px!important;overflow-wrap:anywhere}
+#cardapio .card-desc{font-size:13px!important;line-height:1.5!important;margin:0!important;color:#596c60;overflow-wrap:anywhere}
+#cardapio .card-bottom{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;flex-wrap:wrap;border-top:1px solid #eee6d8;padding-top:12px;margin-top:auto!important}
+#cardapio .card-price{font-size:18px!important;white-space:normal}
+#cardapio .btn-circle-add{position:static!important;max-width:100%;border-radius:22px!important;white-space:normal}
+#cardapio .tabs-row{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;padding:4px 0 12px}
+#cardapio .cat-tab{flex:0 0 auto}
+@media(max-width:720px){#cardapio .cards-grid{grid-template-columns:1fr!important;gap:16px!important}#cardapio .menu-card{min-height:0}#cardapio .card-thumb{height:205px!important}}
+@media(min-width:1100px){#cardapio .cards-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+</style>
+</head>
+<body>
+  <!-- Barra superior -->
+  <div class="top-utility">
+    <div class="top-utility-inner">
+      <div class="utility-group">
+        <span>Av. Margarida, 5359 — Nova Cidade (próx. ao Supermercado Super Nova), Manaus/AM</span>
+        <span>Alertas: (92) 98445-3209 · (92) 99254-9217</span>
+      </div>
+      <div class="utility-group">
+        <span>Ter–Sex: 06h15–12h00 · Sáb/Dom/Feriados: 06h15–13h00 · +25 anos de tradição</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navegação -->
+  <header class="main-header">
+    <div class="header-inner">
+      <a href="#topo" class="logo-brand">
+        <div class="logo-emblem" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M4 15C8 8 15 7 20 11C16 16 10 17 4 15Z" fill="#ff9bc6"/>
+            <path d="M6 17C10 18 15 17 19 14" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <div class="logo-name">Tapiocaria Ely</div>
+          <div class="logo-tag">Amazônia · Manaus</div>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#cardapio">Cardápio Completo</a>
+        <a href="#fidelidade">Cartão Fidelidade</a>
+        <a href="#desconto-vip">Desconto 10% OFF</a>
+        <a href="#pedido">Pedido &amp; Comandas</a>
+      </nav>
+
+      <div>
+        <button class="btn-order-top" type="button" onclick="irParaPedido()">
+          <span>Ver Pedido &amp; Comanda</span>
+          <span class="bag-pill" id="header-bag-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero-section" id="topo">
+    <div>
+      <div class="hero-kicker">Café da Manhã Raiz de Manaus · +25 Anos na Nova Cidade</div>
+      <h1 class="hero-headline">Mais que Tapioca, <em>Amazônia</em></h1>
+      <p class="hero-copy">
+        Cardápio completo feito sob medida para o paladar manauara: tapiocas na goma fresquinha,
+        Pão Caboquinho com tucumã e queijo coalho, Pão Cabocão, Pão Adelaide, cuscuz, farofas,
+        sopa de carne, sucos regionais de cupuaçu e taperebá e café passado na hora.
+      </p>
+      <div class="hero-cta-row">
+        <button class="btn-primary-warm" type="button" onclick="irParaPedido()">Pedir &amp; Ver Comanda</button>
+        <a href="#cardapio"><button class="btn-outline-warm" type="button">Ver Cardápio Completo</button></a>
+      </div>
+
+      <div class="pillars-4">
+        <div class="pillar-item">
+          <div class="pillar-icon">🥙</div>
+          <span>Tapiocas na Chapa</span>
+        </div>
+        <div class="pillar-item">
+          <div class="pillar-icon">🌴</div>
+          <span>Tucumã &amp; Coalho</span>
+        </div>
+        <div class="pillar-item">
+          <div class="pillar-icon">🐬</div>
+          <span>Clube 10 Pedidos</span>
+        </div>
+        <div class="pillar-item">
+          <div class="pillar-icon">🧾</div>
+          <span>Comanda ao Vivo</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual-card" id="hero-3d-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;font-size:12px;">
+        <span style="background:rgba(229,99,150,0.22);border:1px solid rgba(255,194,218,0.5);padding:5px 12px;border-radius:999px;font-weight:700;">
+          Botinho Cor-de-Rosa · Rio Negro
+        </span>
+        <span style="color:#ffe2a8;font-weight:700;">Cardápio Oficial de Manaus</span>
+      </div>
+
+      <div class="scene-stage-3d" id="scene-3d-stage">
+        <div class="leaf-float-left" aria-hidden="true">
+          <svg width="86" height="86" viewBox="0 0 100 100" fill="none">
+            <circle cx="50" cy="50" r="42" fill="#1e7a54" stroke="#6ee7b7" stroke-width="2"/>
+            <path d="M50 50L88 36" stroke="#0c3325" stroke-width="4"/>
+            <path d="M50 50L22 18M50 50L14 64M50 50L58 90M50 50L84 74" stroke="#6ee7b7" stroke-width="1.5" opacity="0.7"/>
+          </svg>
+        </div>
+
+        <div class="boto-float-anim" aria-label="Botinho cor-de-rosa da Amazônia">
+          <svg width="240" height="150" viewBox="0 0 260 160" fill="none">
+            <defs>
+              <linearGradient id="botoPinkGrad" x1="25" y1="25" x2="225" y2="125" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#ffc2dc"/>
+                <stop offset="55%" stop-color="#e56396"/>
+                <stop offset="100%" stop-color="#b8346b"/>
+              </linearGradient>
+            </defs>
+            <path d="M40 96C62 52 122 36 174 56C198 65 215 80 238 85C249 87 254 94 244 100C228 107 208 104 192 108C154 118 104 120 66 106L30 126L42 100L20 84L40 96Z" fill="url(#botoPinkGrad)"/>
+            <path d="M72 100C110 112 152 112 188 101C160 92 114 91 72 100Z" fill="#ffeaf3" opacity="0.82"/>
+            <path d="M124 46C134 28 148 30 150 50" fill="#f279a8"/>
+            <circle cx="196" cy="82" r="4.5" fill="#1d0b13"/>
+            <circle cx="197.4" cy="80.6" r="1.5" fill="#fff"/>
+          </svg>
+        </div>
+
+        <div class="leaf-float-right" aria-hidden="true">
+          <svg width="84" height="84" viewBox="0 0 100 100" fill="none">
+            <path d="M20 80C25 40 55 20 85 18C78 48 58 72 20 80Z" fill="#25895e" stroke="#86efac" stroke-width="2"/>
+            <path d="M22 78L76 24" stroke="#d1fae5" stroke-width="1.8"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="hero-caption-bar">
+        <span><strong>Tapiocaria Ely</strong> · Nova Cidade · Manaus/AM</span>
+        <span style="color:#ffd8e8;font-weight:700;">+25 Anos</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cardápio Completo -->
+  <section class="section-wrap" id="cardapio">
+    <div class="section-head">
+      <h2 class="section-title">Cardápio Completo · Sabor de Manaus</h2>
+      <span style="font-size:13px;color:var(--texto-suave);">Cardápio original completo · Fotos ilustrativas em alguns itens regionais · Escolha tamanho e recheios</span>
+    </div>
+
+    <div class="search-filter-bar">
+      <div class="tabs-row" id="tabs-row">
+        <button class="cat-tab active" type="button" data-cat="todos">Todos</button>
+        <button class="cat-tab" type="button" data-cat="tapiocas">Tapiocas</button>
+        <button class="cat-tab" type="button" data-cat="sanduiches">Sanduíches &amp; Mistos</button>
+        <button class="cat-tab" type="button" data-cat="cuscuz_farofas">Cuscuz, Farofas &amp; Sopa</button>
+        <button class="cat-tab" type="button" data-cat="sucos_vitaminas">Sucos &amp; Vitaminas</button>
+        <button class="cat-tab" type="button" data-cat="bebidas_cafes">Bebidas &amp; Cafés</button>
+      </div>
+
+      <input class="search-inp" type="search" id="search-box" placeholder="Buscar item (ex.: Caboquinho, Tucumã, Cuscuz, Cupuaçu)..." />
+    </div>
+
+    <div id="menu-container"></div>
+  </section>
+
+  <!-- Modal de seleção de Tamanho / Sabores / Recheios -->
+  <div class="modal-overlay" id="item-modal">
+    <div class="modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;">
+        <h3 id="modal-title" style="margin:0;font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--mata-escura);">Item</h3>
+        <button type="button" onclick="fecharModal()" style="border:1px solid #d4c6b0;background:#faf5ec;border-radius:10px;padding:6px 11px;font-weight:700;cursor:pointer;">Fechar</button>
+      </div>
+      <div id="modal-art-box" class="modal-hero-art"></div>
+      <p id="modal-desc" style="margin:10px 0 0;font-size:13px;color:var(--texto-suave);"></p>
+
+      <div id="modal-variants-area"></div>
+      <div id="modal-flavors-area"></div>
+      <div id="modal-msg-erro" class="modal-msg-erro"></div>
+
+      <button type="button" class="btn-finish-order" id="modal-confirm-btn" style="margin-top:16px;">Adicionar ao Pedido</button>
+    </div>
+  </div>
+
+  <!-- Cartão Fidelidade Amazônico -->
+  <section class="section-wrap" id="fidelidade">
+    <div class="loyalty-band">
+      <div class="loyalty-grid">
+        <div>
+          <span style="display:inline-block;background:rgba(229,99,150,0.24);border:1px solid rgba(255,194,218,0.5);padding:5px 12px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#ffd8e8;">
+            Clube Botinho Rosa · Fidelidade
+          </span>
+          <h2 style="font-family:'Cormorant Garamond',serif;font-size:38px;margin:10px 0 8px;line-height:1.04;">
+            A cada 10 pedidos, ganhe 1 <em style="color:#ff9bc6;">Tapioca Completa (P)</em>
+          </h2>
+          <p style="margin:0 0 14px;font-size:14px;line-height:1.6;color:#dff2e8;">
+            Seu cartão fidelidade fica salvo pelo seu número de WhatsApp aqui no site.
+            Cada pedido concluído marca 1 selo do botinho; ao completar <strong>10 selos</strong>,
+            você resgata <strong>1 Tapioca Completa Pequena (P — R$ 35,00)</strong> grátis direto na sua sacola!
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+            <input id="loyalty-phone-lookup" type="tel" placeholder="Digite seu WhatsApp (92) 99999-9999"
+              style="padding:10px 14px;border-radius:999px;border:1px solid rgba(255,255,255,0.28);background:rgba(255,255,255,0.1);color:#fff;font-size:13px;min-width:220px;" />
+            <button type="button" onclick="consultarFidelidade()"
+              style="padding:10px 16px;border-radius:999px;border:none;background:#c8861d;color:#fff;font-weight:800;font-size:13px;cursor:pointer;">
+              Ver Meus Selos
+            </button>
+            <button type="button" onclick="simularSeloTeste()"
+              style="padding:10px 14px;border-radius:999px;border:1px solid rgba(255,216,232,0.5);background:rgba(229,99,150,0.22);color:#ffd8e8;font-weight:700;font-size:12px;cursor:pointer;">
+              +1 Selo Teste
+            </button>
+          </div>
+          <div id="loyalty-feedback" class="inline-alert" style="margin-top:10px;"></div>
+        </div>
+
+        <div class="loyalty-card-box">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+            <div>
+              <div style="font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:700;">Cartão Fidelidade Ely</div>
+              <div id="loyalty-holder-label" style="font-size:12px;color:#ffd8e8;">Informe seu WhatsApp ou conclua um pedido</div>
+            </div>
+            <div style="text-align:right;">
+              <span id="loyalty-counter-badge" style="font-size:18px;font-weight:800;color:#ffe2a8;">0 / 10</span>
+              <div style="font-size:10px;text-transform:uppercase;letter-spacing:0.8px;color:#cde7da;">Selos</div>
+            </div>
+          </div>
+
+          <div class="stamps-10" id="loyalty-stamps-grid"></div>
+
+          <button type="button" class="btn-redeem-loyalty" id="btn-resgatar-completa" onclick="resgatarTapiocaCompletaP()" disabled>
+            Complete 10 pedidos para liberar 1 Tapioca Completa (P) Grátis
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Desconto VIP: Seguir no Instagram + Avaliar no Google Maps -->
+  <section class="section-wrap" id="desconto-vip">
+    <div class="vip-discount-card">
+      <div>
+        <span style="display:inline-block;background:#ffd8e8;color:#7c1d46;padding:5px 12px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;">
+          Missão Social · 10% de Desconto
+        </span>
+        <h2 style="font-family:'Cormorant Garamond',serif;font-size:36px;margin:10px 0 6px;color:var(--mata-escura);line-height:1.05;">
+          Siga nosso Instagram e avalie no Google Maps para ganhar <em style="color:var(--boto-rosa);">10% OFF</em>
+        </h2>
+        <p style="margin:0;font-size:13.5px;color:var(--texto-suave);line-height:1.55;">
+          Apoie a Tapiocaria Ely nas redes e receba <strong>10% de desconto</strong> automático sobre os itens do seu pedido!
+        </p>
+
+        <div class="vip-steps">
+          <div class="vip-step-row">
+            <div>
+              <strong style="font-size:13.5px;color:var(--mata-escura);">1. Seguir @tapiocaria_ely no Instagram</strong>
+              <div style="font-size:12px;color:var(--texto-suave);">Acompanhe nossas novidades e promoções</div>
+            </div>
+            <a class="btn-social-action btn-insta" href="https://www.instagram.com/tapiocaria_ely/" target="_blank" rel="noopener" onclick="marcarPassoSocial('insta')">
+              Seguir no Instagram
+            </a>
+          </div>
+
+          <div class="vip-step-row">
+            <div>
+              <strong style="font-size:13.5px;color:var(--mata-escura);">2. Avaliar no Google Maps (5 estrelas)</strong>
+              <div style="font-size:12px;color:var(--texto-suave);">Av. Margarida, 5359 — Nova Cidade, Manaus/AM</div>
+            </div>
+            <a class="btn-social-action btn-gmaps" href="https://www.google.com/maps/search/?api=1&query=Tapiocaria+Ely+Av.+Margarida+5359+Nova+Cidade+Manaus" target="_blank" rel="noopener" onclick="marcarPassoSocial('maps')">
+              Avaliar no Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="vip-activate-box">
+        <div style="font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:700;color:var(--mata-escura);">
+          Ativar Meu Desconto de 10%
+        </div>
+        <p style="margin:4px 0 12px;font-size:12.5px;color:var(--texto-suave);">
+          Após seguir e avaliar, informe seu @ do Instagram para validar na comanda:
+        </p>
+
+        <label class="form-lbl" style="margin-top:0;">Seu @ do Instagram
+          <input class="form-inp" type="text" id="inp-insta-user" placeholder="Ex.: @seuusuario" />
+        </label>
+
+        <div style="display:flex;flex-direction:column;gap:7px;margin-top:12px;font-size:12.5px;font-weight:600;color:var(--mata-escura);">
+          <label style="display:flex;align-items:center;gap:8px;cursor:pointer;">
+            <input type="checkbox" id="chk-seguiu-insta" />
+            <span>Já segui @tapiocaria_ely no Instagram</span>
+          </label>
+          <label style="display:flex;align-items:center;gap:8px;cursor:pointer;">
+            <input type="checkbox" id="chk-avaliou-maps" />
+            <span>Já avaliei a Tapiocaria Ely no Google Maps</span>
+          </label>
+        </div>
+
+        <button type="button" class="btn-finish-order" style="background:var(--mata-escura);margin-top:14px;" onclick="ativarDescontoVip()">
+          Aplicar 10% OFF no Pedido
+        </button>
+
+        <div id="vip-status-msg" class="inline-alert"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Checkout & Comandas de Pedido -->
+  <section class="checkout-section" id="pedido">
+    <div class="checkout-card">
+      <h2 class="section-title">Finalizar Pedido, Pagamento &amp; Comandas</h2>
+      <p style="margin:6px 0 0;font-size:13.5px;color:var(--texto-suave);">
+        Acompanhe a <strong>Prévia da Comanda ao Vivo</strong> abaixo e gere a <strong>Comanda Oficial</strong>
+        para disparo direto nos WhatsApps <strong>(92) 98445-3209</strong> e <strong>(92) 99254-9217</strong>.
+      </p>
+
+      <div class="checkout-layout">
+        <div>
+          <h3 style="margin:0 0 10px;font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--mata-escura);">Itens Escolhidos</h3>
+          <div id="bag-list">Nenhum item adicionado ainda.</div>
+
+          <div class="total-box">
+            <div class="total-line"><span>Subtotal</span><span id="out-sub">R$ 0,00</span></div>
+            <div class="total-line" id="row-desconto-vip" style="display:none;color:#16543d;font-weight:700;">
+              <span>Desconto VIP 10% OFF (Insta + Maps)</span>
+              <span id="out-desc">- R$ 0,00</span>
+            </div>
+            <div class="total-line"><span>Entrega</span><span id="out-del">R$ 6,00</span></div>
+            <div class="total-line total-final"><span>Total</span><span id="out-tot">R$ 6,00</span></div>
+          </div>
+        </div>
+
+        <div>
+          <h3 style="margin:0 0 6px;font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--mata-escura);">Dados e Pagamento</h3>
+
+          <label class="form-lbl">Seu nome
+            <input class="form-inp" type="text" id="inp-nome" placeholder="Ex.: Júnior" />
+          </label>
+
+          <label class="form-lbl">Seu WhatsApp
+            <input class="form-inp" type="tel" id="inp-fone" placeholder="(92) 99999-9999" />
+          </label>
+
+          <label class="form-lbl">Delivery ou Retirada
+            <select class="form-inp" id="sel-entrega">
+              <option value="delivery">Delivery (Taxa R$ 6,00)</option>
+              <option value="retirada">Retirada no balcão (Grátis)</option>
+            </select>
+          </label>
+
+          <div id="box-endereco">
+            <label class="form-lbl">Bairro de Entrega em Manaus
+              <select class="form-inp" id="sel-bairro">
+                <option value="Nova Cidade">Nova Cidade (Entrega rápida · R$ 6,00)</option>
+                <option value="Cidade Nova">Cidade Nova (R$ 6,00)</option>
+                <option value="Manôa">Manôa (R$ 6,00)</option>
+                <option value="Monte das Oliveiras">Monte das Oliveiras (R$ 6,00)</option>
+                <option value="Parque 10 de Novembro">Parque 10 de Novembro (R$ 6,00)</option>
+                <option value="Flores">Flores (R$ 6,00)</option>
+                <option value="Aleixo">Aleixo (R$ 6,00)</option>
+                <option value="São José / Coroado">São José / Coroado (R$ 6,00)</option>
+                <option value="Outro bairro de Manaus">Outro bairro de Manaus (R$ 6,00)</option>
+              </select>
+            </label>
+            <label class="form-lbl">Rua, Número e Ponto de Referência
+              <input class="form-inp" type="text" id="inp-end" placeholder="Ex.: Av. Margarida, nº 120, próx. ao Super Nova / Praça" />
+            </label>
+          </div>
+
+          <label class="form-lbl">Forma de pagamento
+            <select class="form-inp" id="sel-pagamento">
+              <option value="local">Pagamento no local (entrega ou balcão)</option>
+              <option value="pix">Pix via Link PagSeguro (conclui após pago)</option>
+              <option value="cartao">Cartão via Link PagSeguro (conclui após pago)</option>
+            </select>
+          </label>
+
+          <label class="form-lbl">Observações do preparo manauara (toque para adicionar)
+            <div class="obs-chips-row">
+              <button type="button" class="obs-chip" onclick="adicionarObsRapida('Caprichar no tucumã')">+ Caprichar no tucumã</button>
+              <button type="button" class="obs-chip" onclick="adicionarObsRapida('Banana pacovã bem fritinha')">+ Banana pacovã bem fritinha</button>
+              <button type="button" class="obs-chip" onclick="adicionarObsRapida('Queijo coalho bem passado')">+ Queijo coalho bem passado</button>
+              <button type="button" class="obs-chip" onclick="adicionarObsRapida('Goma bem sequinha')">+ Goma bem sequinha</button>
+            </div>
+            <textarea class="form-inp" id="inp-obs" rows="2" placeholder="Ex.: caprichar no tucumã, banana pacovã bem fritinha, troco para R$ 50..."></textarea>
+          </label>
+
+          <button class="btn-finish-order" type="button" id="btn-finalizar-pedido">Concluir Pedido e Gerar Comanda</button>
+
+          <div id="checkout-erro" class="inline-alert err"></div>
+          <div id="copy-feedback" class="inline-alert ok"></div>
+        </div>
+      </div>
+
+      <!-- DOIS PAINÉIS DE COMANDA SEMPRE VISÍVEIS -->
+      <div class="comandas-wrapper" id="painel-comandas">
+        <!-- Painel A: Prévia da Comanda ao Vivo -->
+        <div class="comanda-panel">
+          <div class="comanda-panel-head">
+            <strong style="font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--mata-escura);">
+              1. Prévia da Comanda ao Vivo
+            </strong>
+            <span class="badge-status-comanda badge-live">Atualiza em tempo real</span>
+          </div>
+          <p style="margin:0 0 8px;font-size:12.5px;color:var(--texto-suave);">
+            Veja exatamente como sua comanda está sendo montada antes mesmo de finalizar:
+          </p>
+          <pre class="comanda-out" id="live-comanda-pre"></pre>
+        </div>
+
+        <!-- Painel B: Comandas Concluídas & Disparo WhatsApp -->
+        <div class="comanda-panel oficial" id="status-box">
+          <div class="comanda-panel-head">
+            <strong style="font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--mata-escura);">
+              2. Comandas Concluídas &amp; Disparo WhatsApp
+            </strong>
+            <span class="badge-status-comanda badge-concluida" id="oficial-badge">Pronta para gerar</span>
+          </div>
+          <div id="oficial-comanda-content">
+            <p style="margin:0 0 10px;font-size:13px;color:var(--texto-suave);">
+              Escolha itens acima, preencha seu nome e WhatsApp e clique em <strong>Concluir Pedido e Gerar Comanda</strong>.
+              A comanda oficial aparecerá aqui com botões diretos para os dois WhatsApps da Tapiocaria Ely.
+            </p>
+            <div class="comanda-actions-row">
+              <button type="button" class="btn-copy-comanda" onclick="simularComandaRapida()">
+                Simular Pedido de Exemplo na Comanda
+              </button>
+            </div>
+          </div>
+
+          <div id="historico-comandas-area" style="margin-top:14px;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="footer-band">
+    <div class="footer-inner">
+      <div>
+        <h3 class="footer-title">Tapiocaria Ely</h3>
+        <div style="font-size:13px;color:#ead9c2;">Av. Margarida, 5359 — Nova Cidade (próx. ao Supermercado Super Nova), Manaus/AM · +25 anos de história</div>
+      </div>
+      <div style="font-size:13px;color:#ead9c2;">
+        WhatsApps de alerta: <strong>5592984453209</strong> e <strong>5592992549217</strong>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const DESTINOS_WHATSAPP = ["5592984453209", "5592992549217"];
+    const LINK_PAGSEGURO = "https://pag.ae/SEU-LINK-PAGSEGURO";
+    const WEBHOOK_URL = "https://SEU-ENDPOINT-DE-WEBHOOK/pedido-concluido";
+    const TAXA_DELIVERY = 6.00;
+
+    // Ilustrações Vetoriais Artesanais de Manaus / Amazonas
+    const ILUSTRACOES_MANAUS = {
+      tapioca_simples: `
+        <svg viewBox="0 0 220 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="110" cy="102" rx="82" ry="11" fill="#d9cbb8" opacity="0.55"/>
+          <path d="M36 86 C36 38, 184 38, 184 86 Z" fill="#fffdf9" stroke="#e4d6c0" stroke-width="2.5"/>
+          <path d="M44 84 C44 45, 176 45, 176 84" stroke="#f2e6d3" stroke-width="2" stroke-dasharray="4 4"/>
+          <circle cx="85" cy="64" r="2.2" fill="#e6d7c1"/><circle cx="112" cy="56" r="2.5" fill="#e6d7c1"/><circle cx="138" cy="67" r="2" fill="#e6d7c1"/>
+        </svg>`,
+      tapioca_recheada: `
+        <svg viewBox="0 0 220 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="110" cy="104" rx="84" ry="11" fill="#d9cbb8" opacity="0.55"/>
+          <path d="M34 86 C34 36, 186 36, 186 86 Z" fill="#fffdf9" stroke="#e2d2ba" stroke-width="2.5"/>
+          <path d="M38 86 Q110 99 182 86 L174 76 Q110 86 46 76 Z" fill="#f7c844"/>
+          <path d="M52 82 Q76 74 96 83 M108 84 Q134 75 162 82" stroke="#ea580c" stroke-width="4.5" stroke-linecap="round"/>
+          <ellipse cx="82" cy="83" rx="10" ry="5" fill="#d97706"/>
+          <ellipse cx="136" cy="83" rx="11" ry="5" fill="#d97706"/>
+        </svg>`,
+      tapioca_completa: `
+        <svg viewBox="0 0 220 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="110" cy="105" rx="88" ry="11" fill="#d9cbb8" opacity="0.6"/>
+          <path d="M30 84 C30 30, 190 30, 190 84 Z" fill="#fffdf9" stroke="#dfcdb2" stroke-width="2.5"/>
+          <path d="M34 84 Q110 103 186 84 L178 70 Q110 86 42 70 Z" fill="#fbbf24"/>
+          <path d="M46 79 Q72 69 96 81 Q124 70 152 81 Q166 75 176 79" stroke="#ea580c" stroke-width="5.5" stroke-linecap="round"/>
+          <path d="M62 86 Q88 94 114 86 Q138 94 162 86" stroke="#7c2d12" stroke-width="4.5" stroke-linecap="round"/>
+          <ellipse cx="84" cy="83" rx="11" ry="5.5" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/>
+          <ellipse cx="136" cy="83" rx="11" ry="5.5" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/>
+          <circle cx="110" cy="79" r="4.5" fill="#fef3c7" stroke="#92400e" stroke-width="1.2"/>
+        </svg>`,
+      pao_caboquinho: `
+        <svg viewBox="0 0 220 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="110" cy="103" rx="80" ry="10" fill="#d9cbb8" opacity="0.55"/>
+          <path d="M42 76 C42 93, 178 93, 178 76 Z" fill="#d98a36" stroke="#9a5614" stroke-width="2"/>
+          <rect x="44" y="65" width="132" height="12" rx="6" fill="#fde047" stroke="#eab308" stroke-width="1.5"/>
+          <path d="M50 65 Q72 55 94 65 Q116 54 138 65 Q156 56 170 65" stroke="#ea580c" stroke-width="6" stroke-linecap="round"/>
+          <ellipse cx="86" cy="63" rx="13" ry="5" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/>
+          <ellipse cx="134" cy="63" rx="13" ry="5" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/>
+          <path d="M40 58 C40 31, 180 31, 180 58 Z" fill="#e59a44" stroke="#9a5614" stroke-width="2"/>
+          <path d="M74 42 Q110 36 146 42" stroke="#f8d29c" stroke-width="3" stroke-linecap="round"/>
+        </svg>`,
+      pao_na_chapa: `
+        <svg viewBox="0 0 220 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="110" cy="103" rx="78" ry="10" fill="#d9cbb8" opacity="0.55"/>
+          <path d="M46 76 C46 92, 174 92, 174 76 Z" fill="#d98a36" stroke="#9a5614" stroke-width="2"/>
+          <path d="M48 68 L172 68 L166 76 L54 76 Z" fill="#facc15"/>
+          <path d="M56 64 Q110 56 164 64" stroke="#92400e" stroke-width="5" stroke-linecap="round"/>
+          <path d="M44 59 C44 33, 176 33, 176 59 Z" fill="#e59a44" stroke="#9a5614" stroke-width="2"/>
+          <path d="M76 43 Q110 37 144 43" stroke="#f8d29c" stroke-width="3" stroke-linecap="round"/>
+        </svg>`,
+      misto_quente: `
+        <svg viewBox="0 0 220 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="110" cy="103" rx="76" ry="10" fill="#d9cbb8" opacity="0.55"/>
+          <polygon points="48,86 168,86 154,36 62,36" fill="#e59a44" stroke="#9a5614" stroke-width="2.2" stroke-linejoin="round"/>
+          <polygon points="56,80 160,80 148,43 68,43" fill="#fff7e6"/>
+          <path d="M52 72 L164 72 L160 79 L56 79 Z" fill="#facc15"/>
+          <path d="M58 66 L158 66 L155 72 L61 72 Z" fill="#f472b6"/>
+          <line x1="62" y1="36" x2="168" y2="86" stroke="#b45309" stroke-width="2" stroke-dasharray="4 3"/>
+        </svg>`,
+      cuscuz_regional: `
+        <svg viewBox="0 0 220 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="110" cy="98" rx="82" ry="12" fill="#e2d5c1"/>
+          <path d="M62 90 L76 42 Q110 34 144 42 L158 90 Q110 98 62 90 Z" fill="#f59e0b" stroke="#b45309" stroke-width="2"/>
+          <ellipse cx="110" cy="42" rx="34" ry="8" fill="#fbbf24" stroke="#b45309" stroke-width="1.5"/>
+          <rect x="86" y="37" width="48" height="9" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.2"/>
+          <path d="M90 37 Q110 31 130 37" stroke="#ea580c" stroke-width="4" stroke-linecap="round"/>
+        </svg>`,
+      farofa_regional: `
+        <svg viewBox="0 0 220 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="110" cy="100" rx="80" ry="10" fill="#d9cbb8" opacity="0.55"/>
+          <path d="M44 68 C44 96, 176 96, 176 68 Z" fill="#16543d" stroke="#0c3325" stroke-width="2.2"/>
+          <path d="M50 68 Q110 44 170 68 Z" fill="#eab308"/>
+          <circle cx="88" cy="60" r="6" fill="#92400e"/>
+          <circle cx="114" cy="56" r="7" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/>
+          <circle cx="136" cy="61" r="5.5" fill="#fef3c7"/>
+          <circle cx="102" cy="63" r="4" fill="#7c2d12"/>
+        </svg>`,
+      sopa_carne: `
+        <svg viewBox="0 0 220 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="110" cy="102" rx="76" ry="10" fill="#d9cbb8" opacity="0.55"/>
+          <path d="M48 62 C48 96, 172 96, 172 62 Z" fill="#8f461c" stroke="#5c2b0e" stroke-width="2.2"/>
+          <ellipse cx="110" cy="62" rx="62" ry="13" fill="#d97706" stroke="#92400e" stroke-width="2"/>
+          <rect x="82" y="57" width="14" height="9" rx="3" fill="#7c2d12"/>
+          <circle cx="114" cy="61" r="5.5" fill="#fef08a"/>
+          <circle cx="134" cy="60" r="4.5" fill="#16a34a"/>
+          <path d="M88 42 Q84 32 90 24 M110 40 Q106 30 112 22 M132 42 Q128 32 134 24" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>`,
+      suco_amazonia: `
+        <svg viewBox="0 0 220 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="110" cy="104" rx="48" ry="8" fill="#d9cbb8" opacity="0.6"/>
+          <polygon points="82,34 138,34 130,98 90,98" fill="#ffffff" fill-opacity="0.75" stroke="#94a3b8" stroke-width="2"/>
+          <polygon points="85,46 135,46 128,95 92,95" fill="#f59e0b"/>
+          <ellipse cx="110" cy="46" rx="25" ry="5" fill="#fcd34d"/>
+          <line x1="122" y1="20" x2="108" y2="78" stroke="#16543d" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="82" cy="34" r="12" fill="#facc15" stroke="#ca8a04" stroke-width="2"/>
+        </svg>`,
+      vitamina_cremosa: `
+        <svg viewBox="0 0 220 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="110" cy="104" rx="50" ry="8" fill="#d9cbb8" opacity="0.6"/>
+          <path d="M80 34 L140 34 L131 98 L89 98 Z" fill="#fff1f6" stroke="#f472b6" stroke-width="2"/>
+          <path d="M83 45 L137 45 L129 95 L91 95 Z" fill="#f9a8d4"/>
+          <path d="M82 44 Q96 34 110 42 Q124 34 138 44" fill="#fffdf9"/>
+          <line x1="120" y1="18" x2="108" y2="75" stroke="#e56396" stroke-width="4" stroke-linecap="round"/>
+        </svg>`,
+      refrigerante_amazonia: `
+        <svg viewBox="0 0 220 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="110" cy="104" rx="46" ry="8" fill="#d9cbb8" opacity="0.6"/>
+          <rect x="86" y="34" width="48" height="66" rx="10" fill="#15803d" stroke="#0c3325" stroke-width="2"/>
+          <rect x="88" y="52" width="44" height="26" fill="#fef08a"/>
+          <circle cx="110" cy="65" r="9" fill="#dc2626"/>
+          <rect x="92" y="29" width="36" height="6" rx="3" fill="#cbd5e1"/>
+        </svg>`,
+      cafe_nescal: `
+        <svg viewBox="0 0 220 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="110" cy="100" rx="64" ry="9" fill="#d9cbb8" opacity="0.6"/>
+          <path d="M74 48 L142 48 L136 88 C134 95, 82 95, 80 88 Z" fill="#fffdf9" stroke="#8f461c" stroke-width="2.2"/>
+          <path d="M142 56 C158 56, 158 80, 140 80" stroke="#8f461c" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+          <ellipse cx="108" cy="48" rx="34" ry="7" fill="#78350f"/>
+          <path d="M94 34 Q90 25 96 18 M112 32 Q108 23 114 16" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>`
+    };
+
+    // Cardápio Completo Oficial da Tapiocaria Ely (100% Manaus/AM)
+    const CARDAPIO_COMPLETO = [
+      // TAPIOCAS
+      {
+        id: "tap-simples", cat: "tapiocas", badge: "Tapiocas Simples", tagArt: "Goma Fresca", bg: "#eef8f2",
+        art: "tapioca_simples",
+        nome: "Tapioca Simples",
+        desc: "Massa de goma fresquinha passada na chapa na hora.",
+        variantes: [
+          { label: "P", preco: 7.00 },
+          { label: "M", preco: 13.00 },
+          { label: "G", preco: 18.00 }
+        ]
+      },
+      {
+        id: "tap-1item", cat: "tapiocas", badge: "Tapioca c/ 1 Item", tagArt: "1 Recheio", bg: "#f3f9f5",
+        art: "tapioca_recheada",
+        nome: "Tapioca c/ (1) Item",
+        desc: "Escolha 1 item: Queijo, ovos, presunto ou castanha.",
+        variantes: [
+          { label: "PP", preco: 10.00 },
+          { label: "P", preco: 15.00 },
+          { label: "M", preco: 28.00 },
+          { label: "G", preco: 35.00 }
+        ],
+        opcoes: ["Queijo", "Ovos", "Presunto", "Castanha"],
+        maxOpcoes: 1
+      },
+      {
+        id: "tap-esp-1item", cat: "tapiocas", badge: "Tapioca Especial", tagArt: "Tucumã / Regional", bg: "#fdf5e6",
+        art: "tapioca_recheada",
+        nome: "Tapioca Especial (1 Item)",
+        desc: "Escolha 1 item especial: Banana, tucumã, queijo, castanha ou carne.",
+        variantes: [
+          { label: "PP", preco: 15.00 },
+          { label: "P", preco: 20.00 },
+          { label: "M", preco: 30.00 },
+          { label: "G", preco: 40.00 }
+        ],
+        opcoes: ["Banana", "Tucumã", "Queijo", "Castanha", "Carne"],
+        maxOpcoes: 1
+      },
+      {
+        id: "tap-2itens", cat: "tapiocas", badge: "Tapioca c/ 2 Itens", tagArt: "2 Recheios", bg: "#fff1f6",
+        art: "tapioca_recheada",
+        nome: "Tapioca c/ (2) Itens",
+        desc: "Escolha até 2 itens: Tucumã, queijo, ovos ou presunto.",
+        variantes: [
+          { label: "PP", preco: 15.00 },
+          { label: "P", preco: 20.00 },
+          { label: "M", preco: 35.00 },
+          { label: "G", preco: 40.00 }
+        ],
+        opcoes: ["Tucumã", "Queijo", "Ovos", "Presunto"],
+        maxOpcoes: 2
+      },
+      {
+        id: "tap-3itens", cat: "tapiocas", badge: "Tapioca c/ 3 Itens", tagArt: "3 Recheios", bg: "#eef8f2",
+        art: "tapioca_completa",
+        nome: "Tapioca c/ 3 Itens",
+        desc: "Escolha até 3 itens: Queijo, tucumã, castanha, presunto, banana, ovos ou carne.",
+        variantes: [
+          { label: "PP", preco: 20.00 },
+          { label: "P", preco: 28.00 },
+          { label: "M", preco: 38.00 },
+          { label: "G", preco: 42.00 }
+        ],
+        opcoes: ["Queijo", "Tucumã", "Castanha", "Presunto", "Banana", "Ovos", "Carne"],
+        maxOpcoes: 3
+      },
+      {
+        id: "tap-4itens", cat: "tapiocas", badge: "Tapioca c/ 4 Itens", tagArt: "4 Recheios", bg: "#fdf5e6",
+        art: "tapioca_completa",
+        nome: "Tapioca c/ 4 Itens",
+        desc: "Escolha até 4 itens: Queijo, tucumã, carne, castanha, presunto, banana ou ovos.",
+        variantes: [
+          { label: "PP", preco: 23.00 },
+          { label: "P", preco: 30.00 },
+          { label: "M", preco: 50.00 },
+          { label: "G", preco: 60.00 }
+        ],
+        opcoes: ["Queijo", "Tucumã", "Carne", "Castanha", "Presunto", "Banana", "Ovos"],
+        maxOpcoes: 4
+      },
+      {
+        id: "tap-adelaide", cat: "tapiocas", badge: "Tapioca Adelaide", tagArt: "Banana, Queijo & Carne", bg: "#fff1f6",
+        art: "tapioca_completa",
+        nome: "Tapioca Adelaide",
+        desc: "Banana pacovã frita, queijo coalho e carne.",
+        variantes: [
+          { label: "PP", preco: 20.00 },
+          { label: "P", preco: 25.00 },
+          { label: "M", preco: 35.00 },
+          { label: "G", preco: 40.00 }
+        ]
+      },
+      {
+        id: "tap-completa", cat: "tapiocas", badge: "Tapioca Completa", tagArt: "Campeã da Casa", bg: "#fff1f6",
+        art: "tapioca_completa",
+        nome: "Tapioca Completa",
+        desc: "A clássica completa da Tapiocaria Ely (disponível nos tamanhos P, M e G).",
+        variantes: [
+          { label: "P", preco: 35.00 },
+          { label: "M", preco: 55.00 },
+          { label: "G", preco: 65.00 }
+        ]
+      },
+
+      // SANDUÍCHES & MISTOS
+      { id: "pao-simples", cat: "sanduiches", badge: "Sanduíches", tagArt: "Na Chapa", bg: "#fdf5e6", art: "pao_na_chapa", nome: "Pão Simples", desc: "Pão francês fresquinho na chapa.", preco: 2.00 },
+      { id: "pao-queijo-ovos", cat: "sanduiches", badge: "Sanduíches", tagArt: "Queijo ou Ovos", bg: "#fdf5e6", art: "pao_na_chapa", nome: "Pão c/ Queijo ou Ovos", desc: "Escolha queijo ou ovos na chapa.", preco: 7.00, opcoes: ["Queijo", "Ovos"], maxOpcoes: 1 },
+      { id: "pao-ovo-queijo", cat: "sanduiches", badge: "Sanduíches", tagArt: "Ovo & Queijo", bg: "#fdf5e6", art: "pao_na_chapa", nome: "Pão Ovo c/ Queijo", desc: "Pão na chapa com ovo e queijo.", preco: 13.00 },
+      { id: "pao-banana", cat: "sanduiches", badge: "Sanduíches", tagArt: "Banana Pacovã", bg: "#fdf5e6", art: "pao_na_chapa", nome: "Pão c/ Banana", desc: "Pão na chapa com banana frita.", preco: 13.00 },
+      { id: "pao-banana-queijo", cat: "sanduiches", badge: "Sanduíches", tagArt: "Banana & Queijo", bg: "#fdf5e6", art: "pao_na_chapa", nome: "Pão c/ Banana, Queijo", desc: "Pão com banana frita e queijo derretido.", preco: 15.00 },
+      { id: "pao-tucuma-queijo", cat: "sanduiches", badge: "Sanduíches", tagArt: "Tucumã & Queijo", bg: "#eef8f2", art: "pao_caboquinho", nome: "Pão c/ Tucumã / e Queijo", desc: "Pão recheado com tucumã e queijo.", preco: 15.00 },
+      { id: "pao-carne-queijo-banana", cat: "sanduiches", badge: "Sanduíches", tagArt: "Carne & Queijo/Banana", bg: "#fdf5e6", art: "pao_na_chapa", nome: "Pão c/ Carne e Queijo/Banana", desc: "Carne com queijo ou banana.", preco: 15.00, opcoes: ["Carne e Queijo", "Carne e Banana"], maxOpcoes: 1 },
+      { id: "pao-caboquinho", cat: "sanduiches", badge: "Sanduíches Especiais", tagArt: "Clássico de Manaus", bg: "#fff1f6", art: "pao_caboquinho", nome: "Pão Caboquinho", desc: "O autêntico X-Caboquinho manauara com tucumã, queijo coalho e banana frita.", preco: 16.00 },
+      { id: "pao-caboquinho-carnes", cat: "sanduiches", badge: "Sanduíches Especiais", tagArt: "Reforçado", bg: "#fff1f6", art: "pao_caboquinho", nome: "Pão Caboquinho c/ Carnes", desc: "Caboquinho reforçado com carnes.", preco: 18.00 },
+      { id: "pao-cabocao", cat: "sanduiches", badge: "Sanduíches Especiais", tagArt: "Especial da Casa", bg: "#fff1f6", art: "pao_caboquinho", nome: "Pão Cabocão", desc: "Sanduíche especial da Tapiocaria Ely.", preco: 17.00 },
+      { id: "pao-adelaide", cat: "sanduiches", badge: "Sanduíches Especiais", tagArt: "Carne, Queijo & Banana", bg: "#fff1f6", art: "pao_caboquinho", nome: "Pão Adelaide", desc: "Carne, queijo coalho e banana frita.", preco: 17.00 },
+      { id: "misto", cat: "sanduiches", badge: "Mistos", tagArt: "Misto Quente", bg: "#f3efe6", art: "misto_quente", nome: "Misto", desc: "Misto quente na chapa.", preco: 8.00 },
+      { id: "misto-carne", cat: "sanduiches", badge: "Mistos", tagArt: "Com Carne", bg: "#f3efe6", art: "misto_quente", nome: "Misto c/ Carne", desc: "Misto quente recheado com carne.", preco: 20.00 },
+      { id: "misto-tucuma-banana", cat: "sanduiches", badge: "Mistos", tagArt: "Tucumã ou Banana", bg: "#f3efe6", art: "misto_quente", nome: "Misto c/ Tucumã / Banana", desc: "Misto com tucumã ou banana.", preco: 18.00, opcoes: ["Com Tucumã", "Com Banana"], maxOpcoes: 1 },
+      { id: "misto-ovos", cat: "sanduiches", badge: "Mistos", tagArt: "Com Ovos", bg: "#f3efe6", art: "misto_quente", nome: "Misto c/ Ovos", desc: "Misto quente com ovos.", preco: 15.00 },
+
+      // CUSCUZ, FAROFAS & SOPA
+      { id: "cuscuz-simples", cat: "cuscuz_farofas", badge: "Cuscuz", tagArt: "250g Quentinho", bg: "#fdf5e6", art: "cuscuz_regional", nome: "Cuscuz Simples (250g)", desc: "Porção de cuscuz fofinho quentinho (250g).", preco: 7.00 },
+      {
+        id: "cuscuz-esp-3", cat: "cuscuz_farofas", badge: "Cuscuz Especial", tagArt: "3 Itens · 250g", bg: "#fdf5e6",
+        art: "cuscuz_regional",
+        nome: "Cuscuz Esp. 3 Itens (250g)",
+        desc: "Escolha até 3 itens: Queijo, ovos, presunto ou banana.",
+        preco: 15.00,
+        opcoes: ["Queijo", "Ovos", "Presunto", "Banana"],
+        maxOpcoes: 3
+      },
+      {
+        id: "cuscuz-esp-4", cat: "cuscuz_farofas", badge: "Cuscuz Especial", tagArt: "4 Itens · Regional", bg: "#fdf5e6",
+        art: "cuscuz_regional",
+        nome: "Cuscuz Esp. 4 Itens",
+        desc: "Escolha até 4 itens: Tucumã, castanha, carne, queijo ou ovos.",
+        preco: 18.00,
+        opcoes: ["Tucumã", "Castanha", "Carne", "Queijo", "Ovos"],
+        maxOpcoes: 4
+      },
+      { id: "farofa-carne", cat: "cuscuz_farofas", badge: "Farofas", tagArt: "Farofa de Carne", bg: "#f3efe6", art: "farofa_regional", nome: "Farofa Simples de Carne", desc: "Farofa temperada com carne.", preco: 15.00 },
+      { id: "farofa-banana", cat: "cuscuz_farofas", badge: "Farofas", tagArt: "Com Banana", bg: "#f3efe6", art: "farofa_regional", nome: "Farofa c/ Banana", desc: "Farofa crocante com banana frita.", preco: 17.00 },
+      { id: "farofa-ovos", cat: "cuscuz_farofas", badge: "Farofas", tagArt: "250g c/ Ovos", bg: "#f3efe6", art: "farofa_regional", nome: "Farofa c/ Ovos (250g)", desc: "Porção 250g de farofa com ovos.", preco: 16.00 },
+      { id: "farofa-completa", cat: "cuscuz_farofas", badge: "Farofas", tagArt: "250g Completa", bg: "#f3efe6", art: "farofa_regional", nome: "Farofa Completa (250g)", desc: "Porção 250g completa da casa.", preco: 18.00 },
+      { id: "sopa-carne", cat: "cuscuz_farofas", badge: "Sopa", tagArt: "500ml Fumegante", bg: "#eef8f2", art: "sopa_carne", nome: "Sopa de Carne (500ml)", desc: "Sopa quente de carne (500ml).", preco: 15.00 },
+
+      // SUCOS & VITAMINAS
+      {
+        id: "sucos", cat: "sucos_vitaminas", badge: "Sucos Naturais", tagArt: "Polpas da Amazônia", bg: "#eef7fa",
+        art: "suco_amazonia",
+        nome: "Sucos (200ml / 300ml)",
+        desc: "Sabores: Maracujá, abacaxi, acerola, laranja, taperebá, goiaba, cupuaçu, jenipapo.",
+        variantes: [
+          { label: "200ml", preco: 5.00 },
+          { label: "300ml", preco: 10.00 }
+        ],
+        opcoes: ["Maracujá", "Abacaxi", "Acerola", "Laranja", "Taperebá", "Goiaba", "Cupuaçu", "Jenipapo"],
+        maxOpcoes: 1
+      },
+      { id: "vitamina-simples", cat: "sucos_vitaminas", badge: "Vitaminas", tagArt: "400ml Cremosa", bg: "#fff1f6", art: "vitamina_cremosa", nome: "Vitamina Simples (400ml)", desc: "Vitamina cremosa batida na hora (400ml).", preco: 15.00 },
+      { id: "vitamina-completa", cat: "sucos_vitaminas", badge: "Vitaminas", tagArt: "Reforçada", bg: "#fff1f6", art: "vitamina_cremosa", nome: "Vitamina Completa", desc: "Vitamina completa reforçada.", preco: 18.00 },
+
+      // BEBIDAS & CAFÉS
+      {
+        id: "refrig-lata", cat: "bebidas_cafes", badge: "Refrigerantes", tagArt: "Gelado", bg: "#eef7fa",
+        art: "refrigerante_amazonia",
+        nome: "Refrigerante (220ml / 350ml)",
+        desc: "Gelado na medida.",
+        variantes: [
+          { label: "220ml", preco: 5.00 },
+          { label: "350ml", preco: 7.00 }
+        ]
+      },
+      {
+        id: "refrig-grande", cat: "bebidas_cafes", badge: "Refrigerantes", tagArt: "Baré / Tuchaua", bg: "#eef7fa",
+        art: "refrigerante_amazonia",
+        nome: "Refrig. 600ml / 1Lt",
+        desc: "Sabores: Baré, Coca-Cola, Tuchaua, Antártica.",
+        preco: 10.00,
+        opcoes: ["Baré", "Coca-Cola", "Tuchaua", "Antártica"],
+        maxOpcoes: 1
+      },
+      {
+        id: "cafe-leite", cat: "bebidas_cafes", badge: "Cafés", tagArt: "Passado na Hora", bg: "#f9f1e8",
+        art: "cafe_nescal",
+        nome: "Café c/ Leite (220ml / 300ml)",
+        desc: "Quentinho feito na hora.",
+        variantes: [
+          { label: "220ml", preco: 6.00 },
+          { label: "300ml", preco: 7.00 }
+        ]
+      },
+      {
+        id: "nescal", cat: "bebidas_cafes", badge: "Cafés & Achocolatados", tagArt: "Quentinho", bg: "#f9f1e8",
+        art: "cafe_nescal",
+        nome: "Nescal (220ml / 250ml)",
+        desc: "Nescal quentinho.",
+        variantes: [
+          { label: "220ml", preco: 7.00 },
+          { label: "250ml", preco: 8.00 }
+        ]
+      },
+      {
+        id: "nescal-gelado", cat: "bebidas_cafes", badge: "Gelados", tagArt: "400ml Gelado", bg: "#eef7fa",
+        art: "vitamina_cremosa",
+        nome: "Nescal Gelado (400ml)",
+        desc: "Nescal gelado cremoso (400ml).",
+        preco: 10.00
+      }
+    ];
+
+    const SECOES = [
+      { key: "tapiocas", titulo: "Tapiocas" },
+      { key: "sanduiches", titulo: "Sanduíches & Mistos" },
+      { key: "cuscuz_farofas", titulo: "Cuscuz, Farofas & Sopa" },
+      { key: "sucos_vitaminas", titulo: "Sucos & Vitaminas" },
+      { key: "bebidas_cafes", titulo: "Bebidas & Cafés" }
+    ];
+
+    let filtroCat = "todos";
+    let termoBusca = "";
+    const sacola = [];
+    let pedido = null;
+    const historicoComandas = [];
+    let itemEmModal = null;
+    let varianteSelecionadaIdx = 0;
+    let opcoesSelecionadas = [];
+    let descontoVipAtivo = false;
+    let instaUsuarioValidado = "";
+
+    function brl(v) {
+      return "R$ " + Number(v).toFixed(2).replace(".", ",");
+    }
+
+    function obterSvgPrato(artKey) {
+      return ILUSTRACOES_MANAUS[artKey] || ILUSTRACOES_MANAUS.tapioca_completa;
+    }
+
+    function irParaPedido() {
+      const el = document.getElementById("pedido");
+      if (el) el.scrollIntoView({ behavior: "smooth" });
+    }
+
+    function adicionarObsRapida(texto) {
+      const el = document.getElementById("inp-obs");
+      const atual = el.value.trim();
+      if (!atual) {
+        el.value = texto;
+      } else if (!atual.toLowerCase().includes(texto.toLowerCase())) {
+        el.value = atual + ", " + texto;
+      }
+      atualizarComandaAoVivo();
+    }
+
+    // Movimento 3D suave no painel do Botinho Cor-de-Rosa
+    const heroCard = document.getElementById("hero-3d-card");
+    const sceneStage = document.getElementById("scene-3d-stage");
+    if (heroCard && sceneStage) {
+      heroCard.addEventListener("mousemove", (e) => {
+        const r = heroCard.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - 0.5;
+        const y = (e.clientY - r.top) / r.height - 0.5;
+        sceneStage.style.transform = `rotateY(${x * 16}deg) rotateX(${-y * 16}deg)`;
+      });
+      heroCard.addEventListener("mouseleave", () => {
+        sceneStage.style.transform = "rotateY(0deg) rotateX(0deg)";
+      });
+    }
+
+    function faixaPrecoTexto(item) {
+      if (item.variantes && item.variantes.length) {
+        const min = Math.min(...item.variantes.map(v => v.preco));
+        const max = Math.max(...item.variantes.map(v => v.preco));
+        return min === max ? brl(min) : `${brl(min)} a ${brl(max)}`;
+      }
+      return brl(item.preco);
+    }
+
+    // Fotos de referencia opcionais. Se a fonte externa falhar, a ilustracao original aparece.
+    function fotoReferencia(item) {
+      if (item.cat === 'tapiocas') return 'https://cdn.pixabay.com/photo/2017/07/04/19/28/tapioca-2472281_1280.jpg';
+      if (item.cat === 'sanduiches' && /caboquinho|tucumã/i.test(item.nome + ' ' + item.desc)) return 'https://opovoamazonense.com.br/wp-content/uploads/2021/06/x-caboquinho.jpg';
+      return '';
+    }
+    function renderMenu() {
+      const container = document.getElementById("menu-container");
+      container.innerHTML = "";
+
+      const secoesVisiveis = filtroCat === "todos"
+        ? SECOES
+        : SECOES.filter(s => s.key === filtroCat);
+
+      secoesVisiveis.forEach(sec => {
+        const itens = CARDAPIO_COMPLETO.filter(i =>
+          i.cat === sec.key &&
+          (i.nome.toLowerCase().includes(termoBusca) || i.desc.toLowerCase().includes(termoBusca))
+        );
+        if (!itens.length) return;
+
+        const h3 = document.createElement("h3");
+        h3.className = "subcat-title";
+        h3.textContent = sec.titulo;
+        container.appendChild(h3);
+
+        const grid = document.createElement("div");
+        grid.className = "cards-grid";
+
+        itens.forEach(item => {
+          const precisaConfig = (item.variantes && item.variantes.length) || (item.opcoes && item.opcoes.length);
+          const card = document.createElement("article");
+          card.className = "menu-card";
+          card.innerHTML = `
+            <div>
+              <div class="card-thumb" style="background:${item.bg};">
+                <div class="card-svg-art" aria-hidden="true">${obterSvgPrato(item.art)}</div>
+                ${fotoReferencia(item) ? `<img class="ely-photo" src="${fotoReferencia(item)}" alt="Foto ilustrativa de ${item.nome}" loading="lazy" onerror="this.remove()">` : ''}
+                <span class="thumb-badge">${item.badge}</span>
+                <span class="thumb-art">${item.tagArt || "Manaus"}</span>
+              </div>
+              <h4 class="card-title">${item.nome}</h4>
+              <p class="card-desc">${item.desc}</p>
+            </div>
+            <div class="card-bottom">
+              <span class="card-price">${faixaPrecoTexto(item)}</span>
+              <button class="btn-circle-add" type="button" onclick="selecionarProduto('${item.id}')">
+                ${precisaConfig ? "Escolher +" : "Adicionar +"}
+              </button>
+            </div>
+          `;
+          grid.appendChild(card);
+        });
+
+        container.appendChild(grid);
+      });
+    }
+
+    function mostrarErroModal(msg) {
+      const el = document.getElementById("modal-msg-erro");
+      if (!msg) {
+        el.style.display = "none";
+        el.textContent = "";
+      } else {
+        el.style.display = "block";
+        el.textContent = msg;
+      }
+    }
+
+    function selecionarProduto(id) {
+      const item = CARDAPIO_COMPLETO.find(i => i.id === id);
+      if (!item) return;
+
+      const temVariantes = item.variantes && item.variantes.length > 0;
+      const temOpcoes = item.opcoes && item.opcoes.length > 0;
+
+      if (!temVariantes && !temOpcoes) {
+        addNaSacola(item.nome, item.preco, item.art);
+        return;
+      }
+
+      itemEmModal = item;
+      varianteSelecionadaIdx = 0;
+      opcoesSelecionadas = [];
+      mostrarErroModal("");
+
+      document.getElementById("modal-title").textContent = item.nome;
+      document.getElementById("modal-desc").textContent = item.desc;
+      const modalArt = document.getElementById("modal-art-box");
+      modalArt.style.background = item.bg || "#f4ebe0";
+      modalArt.innerHTML = obterSvgPrato(item.art);
+      renderModalContent();
+      document.getElementById("item-modal").style.display = "grid";
+    }
+
+    function fecharModal() {
+      document.getElementById("item-modal").style.display = "none";
+      itemEmModal = null;
+      mostrarErroModal("");
+    }
+
+    function renderModalContent() {
+      if (!itemEmModal) return;
+      const vArea = document.getElementById("modal-variants-area");
+      const fArea = document.getElementById("modal-flavors-area");
+
+      if (itemEmModal.variantes && itemEmModal.variantes.length) {
+        vArea.innerHTML = `
+          <div class="opt-group-title">Escolha o tamanho</div>
+          <div class="opt-pill-grid">
+            ${itemEmModal.variantes.map((v, idx) => `
+              <button type="button" class="opt-choice ${idx === varianteSelecionadaIdx ? "selected" : ""}" onclick="setVariante(${idx})">
+                <span>${v.label}</span>
+                <strong>${brl(v.preco)}</strong>
+              </button>
+            `).join("")}
+          </div>
+        `;
+      } else {
+        vArea.innerHTML = "";
+      }
+
+      if (itemEmModal.opcoes && itemEmModal.opcoes.length) {
+        const limite = itemEmModal.maxOpcoes || 1;
+        fArea.innerHTML = `
+          <div class="opt-group-title">Escolha até ${limite} ${limite > 1 ? "itens" : "opção"} (${opcoesSelecionadas.length}/${limite})</div>
+          <div class="opt-pill-grid">
+            ${itemEmModal.opcoes.map(op => {
+              const ativo = opcoesSelecionadas.includes(op);
+              return `
+                <button type="button" class="opt-choice ${ativo ? "selected" : ""}" onclick="toggleOpcao('${op}')">
+                  <span>${op}</span>
+                  <span>${ativo ? "✓" : "+"}</span>
+                </button>
+              `;
+            }).join("")}
+          </div>
+        `;
+      } else {
+        fArea.innerHTML = "";
+      }
+    }
+
+    function setVariante(idx) {
+      varianteSelecionadaIdx = idx;
+      mostrarErroModal("");
+      renderModalContent();
+    }
+
+    function toggleOpcao(op) {
+      if (!itemEmModal) return;
+      mostrarErroModal("");
+      const limite = itemEmModal.maxOpcoes || 1;
+      const pos = opcoesSelecionadas.indexOf(op);
+      if (pos >= 0) {
+        opcoesSelecionadas.splice(pos, 1);
+      } else {
+        if (limite === 1) {
+          opcoesSelecionadas = [op];
+        } else if (opcoesSelecionadas.length < limite) {
+          opcoesSelecionadas.push(op);
+        } else {
+          mostrarErroModal(`Você pode escolher no máximo ${limite} itens.`);
+          return;
+        }
+      }
+      renderModalContent();
+    }
+
+    document.getElementById("modal-confirm-btn").addEventListener("click", () => {
+      if (!itemEmModal) return;
+
+      if (itemEmModal.opcoes && itemEmModal.opcoes.length && opcoesSelecionadas.length === 0) {
+        mostrarErroModal("Selecione pelo menos 1 sabor ou recheio antes de adicionar.");
+        return;
+      }
+
+      let precoFinal = itemEmModal.preco || 0;
+      let sufixoTam = "";
+      if (itemEmModal.variantes && itemEmModal.variantes.length) {
+        const v = itemEmModal.variantes[varianteSelecionadaIdx];
+        precoFinal = v.preco;
+        sufixoTam = ` (${v.label})`;
+      }
+
+      const sufixoOpcoes = opcoesSelecionadas.length ? ` [${opcoesSelecionadas.join(", ")}]` : "";
+      addNaSacola(`${itemEmModal.nome}${sufixoTam}${sufixoOpcoes}`, precoFinal, itemEmModal.art);
+      fecharModal();
+    });
+
+    function addNaSacola(nomeCompleto, preco, artKey) {
+      const existente = sacola.find(i => i.nome === nomeCompleto);
+      if (existente) existente.qtd += 1;
+      else sacola.push({ nome: nomeCompleto, preco, art: artKey || "tapioca_completa", qtd: 1 });
+      renderSacola();
+    }
+
+    function mudarQtd(idx, delta) {
+      sacola[idx].qtd += delta;
+      if (sacola[idx].qtd <= 0) sacola.splice(idx, 1);
+      renderSacola();
+    }
+
+    function totais() {
+      const sub = sacola.reduce((acc, i) => acc + i.preco * i.qtd, 0);
+      const desc = descontoVipAtivo && sub > 0 ? Number((sub * 0.10).toFixed(2)) : 0;
+      const subComDesconto = Math.max(0, sub - desc);
+      const tipo = document.getElementById("sel-entrega").value;
+      const del = tipo === "delivery" && sub > 0 ? TAXA_DELIVERY : 0;
+      return { sub, desc, del, tot: subComDesconto + del };
+    }
+
+    function renderSacola() {
+      const list = document.getElementById("bag-list");
+      const qtdTotal = sacola.reduce((acc, i) => acc + i.qtd, 0);
+      document.getElementById("header-bag-count").textContent = qtdTotal;
+
+      if (!sacola.length) {
+        list.innerHTML = "Nenhum item adicionado ainda.";
+      } else {
+        list.innerHTML = sacola.map((i, idx) => `
+          <div class="bag-row">
+            <div class="bag-item-left">
+              <div class="bag-thumb" aria-hidden="true">${obterSvgPrato(i.art)}</div>
+              <div>
+                <strong>${i.nome}</strong><br/>
+                <span style="color:var(--terracota);font-weight:700;">${brl(i.preco * i.qtd)}</span>
+              </div>
+            </div>
+            <div class="qty-ctrl">
+              <button class="qty-btn" type="button" onclick="mudarQtd(${idx}, -1)">-</button>
+              <span>${i.qtd}</span>
+              <button class="qty-btn" type="button" onclick="mudarQtd(${idx}, 1)">+</button>
+            </div>
+          </div>
+        `).join("");
+      }
+
+      const { sub, desc, del, tot } = totais();
+      document.getElementById("out-sub").textContent = brl(sub);
+      const rowDesc = document.getElementById("row-desconto-vip");
+      if (desc > 0) {
+        rowDesc.style.display = "flex";
+        document.getElementById("out-desc").textContent = "- " + brl(desc);
+      } else {
+        rowDesc.style.display = "none";
+      }
+      document.getElementById("out-del").textContent = brl(del);
+      document.getElementById("out-tot").textContent = brl(tot);
+
+      atualizarComandaAoVivo();
+    }
+
+    function textoComanda(p) {
+      const itensStr = p.itens && p.itens.length
+        ? p.itens.map(i => `  • ${i.qtd}x ${i.nome} — ${brl(i.preco * i.qtd)}`).join("\n")
+        : "  (Nenhum item adicionado ainda)";
+
+      const cabecalho = p.concluido
+        ? `✅ COMANDA OFICIAL #${p.numeroComanda || "001"} — TAPIOCARIA ELY`
+        : `📝 PRÉVIA DA COMANDA — TAPIOCARIA ELY`;
+
+      const linhas = [
+        cabecalho,
+        "----------------------------------------",
+        `Cliente: ${p.nome || "(A preencher)"}`,
+        `WhatsApp: ${p.fone || "(A preencher)"}`,
+        `Modalidade: ${p.entrega === "delivery" ? "Delivery Manaus" : "Retirada no Balcão"}`,
+        `Endereço: ${p.entrega === "delivery" ? (p.endereco || "(Informe rua e bairro)") : "Av. Margarida, 5359 — Nova Cidade"}`,
+        `Pagamento: ${p.pagamento.toUpperCase()} (${p.statusPagamento.toUpperCase()})`,
+        "----------------------------------------",
+        "ITENS DO PEDIDO:",
+        itensStr,
+        "----------------------------------------",
+        `Subtotal: ${brl(p.sub)}`
+      ];
+
+      if (p.desc > 0) {
+        linhas.push(`Desconto VIP 10% OFF (${p.instaUser || "@cliente"}): - ${brl(p.desc)}`);
+      }
+      linhas.push(`Entrega: ${brl(p.del)}`);
+      linhas.push(`TOTAL: ${brl(p.tot)}`);
+      linhas.push(`Obs. Preparo: ${p.obs || "Padrão da casa"}`);
+      return linhas.join("\n");
+    }
+
+    function atualizarComandaAoVivo() {
+      const preLive = document.getElementById("live-comanda-pre");
+      if (!preLive) return;
+
+      const nome = document.getElementById("inp-nome").value.trim();
+      const fone = document.getElementById("inp-fone").value.trim();
+      const entrega = document.getElementById("sel-entrega").value;
+      const bairro = document.getElementById("sel-bairro").value;
+      const ruaNumero = document.getElementById("inp-end").value.trim();
+      const endereco = entrega === "delivery"
+        ? (ruaNumero ? `${ruaNumero} — Bairro ${bairro}, Manaus/AM` : `Bairro ${bairro}, Manaus/AM`)
+        : "Av. Margarida, 5359 — Nova Cidade";
+      const pagamento = document.getElementById("sel-pagamento").value;
+      const obs = document.getElementById("inp-obs").value.trim();
+      const { sub, desc, del, tot } = totais();
+
+      const rascunho = {
+        concluido: false,
+        nome,
+        fone,
+        entrega,
+        endereco,
+        pagamento,
+        statusPagamento: pagamento === "local" ? "no local" : "aguardando pago",
+        sub,
+        desc,
+        instaUser: instaUsuarioValidado,
+        del,
+        tot,
+        obs,
+        itens: sacola
+      };
+
+      preLive.textContent = textoComanda(rascunho);
+    }
+
+    async function dispararNotificacao(p) {
+      const comanda = textoComanda(p);
+      try {
+        await fetch(WEBHOOK_URL, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ destinos: DESTINOS_WHATSAPP, pedido: p, comanda })
+        });
+      } catch (_) {}
+      return comanda;
+    }
+
+    function copiarTextoComanda(texto) {
+      const fb = document.getElementById("copy-feedback");
+      const ta = document.createElement("textarea");
+      ta.value = texto;
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        fb.style.display = "block";
+        fb.textContent = "Comanda copiada! Pronto para colar no WhatsApp.";
+        setTimeout(() => { fb.style.display = "none"; }, 3500);
+      } catch (_) {}
+      document.body.removeChild(ta);
+    }
+
+    function renderHistoricoComandas() {
+      const area = document.getElementById("historico-comandas-area");
+      if (!area) return;
+      if (!historicoComandas.length) {
+        area.innerHTML = "";
+        return;
+      }
+      area.innerHTML = `
+        <div style="font-size:12px;font-weight:800;color:var(--mata-escura);margin-bottom:6px;text-transform:uppercase;">
+          Histórico de Comandas Geradas (${historicoComandas.length})
+        </div>
+        ${historicoComandas.map((item, idx) => `
+          <div class="historico-item">
+            <div>
+              <strong>Comanda #${item.numeroComanda}</strong> · ${item.nome} (${brl(item.tot)})
+              <div style="color:var(--texto-suave);font-size:11px;">${item.itens.length} tipo(s) de item · ${item.pagamento.toUpperCase()}</div>
+            </div>
+            <button type="button" class="btn-copy-comanda" style="padding:6px 10px;font-size:11px;" onclick="verComandaHistorico(${idx})">
+              Abrir
+            </button>
+          </div>
+        `).join("")}
+      `;
+    }
+
+    function verComandaHistorico(idx) {
+      if (!historicoComandas[idx]) return;
+      pedido = historicoComandas[idx];
+      renderStatus();
+    }
+
+    function renderStatus() {
+      const content = document.getElementById("oficial-comanda-content");
+      const badge = document.getElementById("oficial-badge");
+      if (!pedido || !content || !badge) return;
+
+      const comandaStr = textoComanda(pedido);
+      const encoded = encodeURIComponent(comandaStr);
+      const waLink1 = `https://wa.me/${DESTINOS_WHATSAPP[0]}?text=${encoded}`;
+      const waLink2 = `https://wa.me/${DESTINOS_WHATSAPP[1]}?text=${encoded}`;
+
+      if (!pedido.concluido) {
+        badge.className = "badge-status-comanda badge-pendente";
+        badge.textContent = "Aguardando Pago";
+        content.innerHTML = `
+          <p style="margin:0 0 8px;font-size:13px;color:var(--texto-suave);">
+            Comanda <strong>#${pedido.numeroComanda}</strong> gerada! Após pagar no Link PagSeguro (${pedido.pagamento.toUpperCase()}),
+            clique em <strong>Confirmar PAGO</strong> para liberar o envio nos 2 WhatsApps:
+          </p>
+          <pre class="comanda-out">${comandaStr}</pre>
+          <div style="margin-top:10px;">
+            <a class="btn-pagseguro-link" href="${LINK_PAGSEGURO}" target="_blank" rel="noopener">1. Abrir Link PagSeguro (${brl(pedido.tot)})</a>
+            <button class="btn-confirm-pago" type="button" onclick="marcarComoPago()">2. Confirmar PAGO e Liberar Disparo WhatsApp</button>
+          </div>
+        `;
+      } else {
+        badge.className = "badge-status-comanda badge-concluida";
+        badge.textContent = `Concluída #${pedido.numeroComanda}`;
+        content.innerHTML = `
+          <p style="margin:0 0 6px;font-size:13px;color:var(--mata-media);font-weight:700;">
+            Comanda concluída e pronta para os 2 números da equipe:
+          </p>
+          <pre class="comanda-out" id="oficial-comanda-pre">${comandaStr}</pre>
+          <div class="comanda-actions-row">
+            <a class="btn-wa-send" href="${waLink1}" target="_blank" rel="noopener">
+              Enviar WhatsApp 1 (98445-3209)
+            </a>
+            <a class="btn-wa-send alt" href="${waLink2}" target="_blank" rel="noopener">
+              Enviar WhatsApp 2 (99254-9217)
+            </a>
+            <button type="button" class="btn-copy-comanda" onclick="copiarComandaAtual()">
+              Copiar Comanda
+            </button>
+          </div>
+        `;
+      }
+
+      renderHistoricoComandas();
+    }
+
+    function copiarComandaAtual() {
+      if (!pedido) return;
+      copiarTextoComanda(textoComanda(pedido));
+    }
+
+    function simularComandaRapida() {
+      if (!sacola.length) {
+        addNaSacola("Tapioca Completa (P)", 35.00, "tapioca_completa");
+        addNaSacola("Pão Caboquinho", 16.00, "pao_caboquinho");
+        addNaSacola("Sucos (200ml / 300ml) (300ml) [Cupuaçu]", 10.00, "suco_amazonia");
+      }
+      if (!document.getElementById("inp-nome").value.trim()) {
+        document.getElementById("inp-nome").value = "Moisés (Cliente Manaus)";
+      }
+      if (!document.getElementById("inp-fone").value.trim()) {
+        document.getElementById("inp-fone").value = "(92) 99123-4567";
+      }
+      if (!document.getElementById("inp-end").value.trim()) {
+        document.getElementById("inp-end").value = "Av. Margarida, 5359 — próx. ao Super Nova";
+      }
+      document.getElementById("sel-pagamento").value = "local";
+      renderSacola();
+      document.getElementById("btn-finalizar-pedido").click();
+    }
+
+    // === DESCONTO VIP (INSTAGRAM + GOOGLE MAPS) ===
+    function marcarPassoSocial(tipo) {
+      if (tipo === "insta") {
+        document.getElementById("chk-seguiu-insta").checked = true;
+      } else if (tipo === "maps") {
+        document.getElementById("chk-avaliou-maps").checked = true;
+      }
+    }
+
+    function ativarDescontoVip() {
+      const instaUser = document.getElementById("inp-insta-user").value.trim();
+      const seguiu = document.getElementById("chk-seguiu-insta").checked;
+      const avaliou = document.getElementById("chk-avaliou-maps").checked;
+      const msgEl = document.getElementById("vip-status-msg");
+
+      if (!seguiu || !avaliou) {
+        msgEl.className = "inline-alert err";
+        msgEl.style.display = "block";
+        msgEl.textContent = "Marque os dois passos (Instagram @tapiocaria_ely e Avaliação no Google Maps) para liberar os 10% OFF.";
+        return;
+      }
+      if (!instaUser) {
+        msgEl.className = "inline-alert err";
+        msgEl.style.display = "block";
+        msgEl.textContent = "Informe seu @ do Instagram para validar o desconto na comanda.";
+        return;
+      }
+
+      descontoVipAtivo = true;
+      instaUsuarioValidado = instaUser.startsWith("@") ? instaUser : "@" + instaUser;
+      msgEl.className = "inline-alert ok";
+      msgEl.style.display = "block";
+      msgEl.textContent = `Desconto VIP de 10% OFF ativado para ${instaUsuarioValidado}! O valor já foi atualizado no resumo e na comanda.`;
+      renderSacola();
+    }
+
+    // === CARTÃO FIDELIDADE (10 PEDIDOS = 1 TAPIOCA COMPLETA P GRÁTIS) ===
+    const FIDELIDADE_STORAGE_KEY = "tapiocaria_ely_fidelidade_v1";
+
+    function normalizarFone(f) {
+      return String(f || "").replace(/\D/g, "");
+    }
+
+    function lerBaseFidelidade() {
+      try {
+        return JSON.parse(localStorage.getItem(FIDELIDADE_STORAGE_KEY) || "{}");
+      } catch (_) {
+        return {};
+      }
+    }
+
+    function salvarBaseFidelidade(db) {
+      try {
+        localStorage.setItem(FIDELIDADE_STORAGE_KEY, JSON.stringify(db));
+      } catch (_) {}
+    }
+
+    function mostrarAvisoFidelidade(texto, tipo) {
+      const el = document.getElementById("loyalty-feedback");
+      if (!texto) {
+        el.style.display = "none";
+        return;
+      }
+      el.className = `inline-alert ${tipo || "ok"}`;
+      el.style.display = "block";
+      el.textContent = texto;
+    }
+
+    function obterCartaoCliente(foneRaw) {
+      const chave = normalizarFone(foneRaw);
+      if (!chave) return { chave: "", selos: 0, premiosDisponiveis: 0, nome: "" };
+      const db = lerBaseFidelidade();
+      if (!db[chave]) {
+        db[chave] = { selos: 0, premiosDisponiveis: 0, nome: "" };
+      }
+      return { chave, ...db[chave] };
+    }
+
+    function registrarPedidoFidelidade(foneRaw, nomeCliente) {
+      const chave = normalizarFone(foneRaw);
+      if (!chave) return;
+      const db = lerBaseFidelidade();
+      if (!db[chave]) db[chave] = { selos: 0, premiosDisponiveis: 0, nome: nomeCliente || "" };
+      if (nomeCliente) db[chave].nome = nomeCliente;
+      db[chave].selos += 1;
+      if (db[chave].selos >= 10) {
+        db[chave].premiosDisponiveis += 1;
+        db[chave].selos -= 10;
+      }
+      salvarBaseFidelidade(db);
+      document.getElementById("loyalty-phone-lookup").value = foneRaw;
+      renderCartaoFidelidade(foneRaw);
+    }
+
+    function simularSeloTeste() {
+      let fone = document.getElementById("loyalty-phone-lookup").value.trim() || document.getElementById("inp-fone").value.trim();
+      if (!normalizarFone(fone)) {
+        fone = "(92) 99999-0000";
+        document.getElementById("loyalty-phone-lookup").value = fone;
+        document.getElementById("inp-fone").value = fone;
+      }
+      registrarPedidoFidelidade(fone, document.getElementById("inp-nome").value.trim() || "Cliente VIP");
+      mostrarAvisoFidelidade("+1 selo adicionado ao cartão fidelidade!", "ok");
+    }
+
+    function consultarFidelidade() {
+      const fone = document.getElementById("loyalty-phone-lookup").value.trim() || document.getElementById("inp-fone").value.trim();
+      if (!normalizarFone(fone)) {
+        mostrarAvisoFidelidade("Digite seu número de WhatsApp para consultar seus selos.", "err");
+        return;
+      }
+      mostrarAvisoFidelidade("");
+      document.getElementById("inp-fone").value = fone;
+      renderCartaoFidelidade(fone);
+    }
+
+    function renderCartaoFidelidade(foneOverride) {
+      const foneAtual = foneOverride || document.getElementById("loyalty-phone-lookup").value || document.getElementById("inp-fone").value;
+      const dados = obterCartaoCliente(foneAtual);
+      const grid = document.getElementById("loyalty-stamps-grid");
+      const badge = document.getElementById("loyalty-counter-badge");
+      const holder = document.getElementById("loyalty-holder-label");
+      const btnResgate = document.getElementById("btn-resgatar-completa");
+
+      const temPremio = dados.premiosDisponiveis > 0;
+      const selosVisuais = temPremio ? 10 : dados.selos;
+
+      badge.textContent = temPremio ? "10 / 10 (Prêmio liberado!)" : `${dados.selos} / 10`;
+      holder.textContent = dados.chave
+        ? `Cliente: ${dados.nome || "WhatsApp"} (${foneAtual})`
+        : "Informe seu WhatsApp ou conclua um pedido para pontuar";
+
+      let slotsHtml = "";
+      for (let i = 1; i <= 10; i++) {
+        const marcado = i <= selosVisuais;
+        const isDecimo = i === 10;
+        slotsHtml += `
+          <div class="stamp-slot ${marcado ? "filled" : ""} ${isDecimo ? "reward-slot" : ""}">
+            <span style="font-size:18px;">${isDecimo ? "🎁" : (marcado ? "🐬" : i)}</span>
+            <span>${isDecimo ? "Completa P" : (marcado ? "Pago" : "#" + i)}</span>
+          </div>
+        `;
+      }
+      grid.innerHTML = slotsHtml;
+
+      if (temPremio) {
+        btnResgate.disabled = false;
+        btnResgate.textContent = `Resgatar 1 Tapioca Completa (P) Grátis (${dados.premiosDisponiveis} disponível)`;
+      } else {
+        btnResgate.disabled = true;
+        const faltam = 10 - dados.selos;
+        btnResgate.textContent = `Faltam ${faltam} pedido(s) para ganhar 1 Tapioca Completa (P) Grátis`;
+      }
+    }
+
+    function resgatarTapiocaCompletaP() {
+      const foneAtual = document.getElementById("loyalty-phone-lookup").value || document.getElementById("inp-fone").value;
+      const chave = normalizarFone(foneAtual);
+      if (!chave) {
+        mostrarAvisoFidelidade("Informe o mesmo WhatsApp do cartão fidelidade para resgatar.", "err");
+        return;
+      }
+      const db = lerBaseFidelidade();
+      if (!db[chave] || db[chave].premiosDisponiveis <= 0) {
+        mostrarAvisoFidelidade("Você ainda não possui prêmio disponível para resgate.", "err");
+        return;
+      }
+      db[chave].premiosDisponiveis -= 1;
+      salvarBaseFidelidade(db);
+
+      addNaSacola("🎁 PRÊMIO FIDELIDADE: Tapioca Completa (P)", 0.00, "tapioca_completa");
+      renderCartaoFidelidade(foneAtual);
+      irParaPedido();
+    }
+
+    async function marcarComoPago() {
+      if (!pedido) return;
+      pedido.statusPagamento = "pago";
+      pedido.concluido = true;
+      registrarPedidoFidelidade(pedido.fone, pedido.nome);
+      await dispararNotificacao(pedido);
+      renderStatus();
+    }
+
+    document.querySelectorAll(".cat-tab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".cat-tab").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        filtroCat = btn.dataset.cat;
+        renderMenu();
+      });
+    });
+
+    document.getElementById("search-box").addEventListener("input", (e) => {
+      termoBusca = e.target.value.trim().toLowerCase();
+      renderMenu();
+    });
+
+    document.getElementById("sel-entrega").addEventListener("change", (e) => {
+      document.getElementById("box-endereco").style.display = e.target.value === "delivery" ? "block" : "none";
+      renderSacola();
+    });
+
+    ["inp-nome", "inp-fone", "sel-bairro", "inp-end", "sel-pagamento", "inp-obs"].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) {
+        el.addEventListener("input", atualizarComandaAoVivo);
+        el.addEventListener("change", atualizarComandaAoVivo);
+      }
+    });
+
+    document.getElementById("inp-fone").addEventListener("input", (e) => {
+      document.getElementById("loyalty-phone-lookup").value = e.target.value;
+      renderCartaoFidelidade(e.target.value);
+    });
+
+    document.getElementById("btn-finalizar-pedido").addEventListener("click", async () => {
+      const erroCheckout = document.getElementById("checkout-erro");
+      erroCheckout.style.display = "none";
+
+      const nome = document.getElementById("inp-nome").value.trim();
+      const fone = document.getElementById("inp-fone").value.trim();
+      const entrega = document.getElementById("sel-entrega").value;
+      const bairro = document.getElementById("sel-bairro").value;
+      const ruaNumero = document.getElementById("inp-end").value.trim();
+      const endereco = entrega === "delivery" ? `${ruaNumero} — Bairro ${bairro}, Manaus/AM` : "";
+      const pagamento = document.getElementById("sel-pagamento").value;
+      const obs = document.getElementById("inp-obs").value.trim();
+      const { sub, desc, del, tot } = totais();
+
+      if (!sacola.length || !nome || !fone) {
+        erroCheckout.style.display = "block";
+        erroCheckout.textContent = "Adicione itens ao pedido e preencha seu nome e WhatsApp.";
+        return;
+      }
+      if (entrega === "delivery" && !ruaNumero) {
+        erroCheckout.style.display = "block";
+        erroCheckout.textContent = "Informe a rua, número e referência para entrega em Manaus.";
+        return;
+      }
+
+      const exigePago = pagamento === "pix" || pagamento === "cartao";
+      const numeroComanda = String(historicoComandas.length + 1).padStart(3, "0");
+
+      pedido = {
+        numeroComanda,
+        nome,
+        fone,
+        entrega,
+        endereco,
+        pagamento,
+        statusPagamento: exigePago ? "pendente" : "pago_no_local",
+        concluido: !exigePago,
+        sub,
+        desc,
+        instaUser: instaUsuarioValidado,
+        del,
+        tot,
+        obs,
+        itens: JSON.parse(JSON.stringify(sacola))
+      };
+
+      historicoComandas.unshift(pedido);
+
+      if (pedido.concluido) {
+        registrarPedidoFidelidade(pedido.fone, pedido.nome);
+        await dispararNotificacao(pedido);
+      }
+
+      renderStatus();
+      const painelEl = document.getElementById("painel-comandas");
+      if (painelEl) painelEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+
+    renderMenu();
+    renderSacola();
+    renderCartaoFidelidade();
+    atualizarComandaAoVivo();
+  </script>
+<p class="ely-photo-note" style="text-align:center;padding:14px">Fotos externas são apenas referências e podem não carregar. Para publicar comercialmente, utilize fotografias próprias ou autorizadas. Produtos e preços preservados do arquivo original.</p></body>
+</html>
